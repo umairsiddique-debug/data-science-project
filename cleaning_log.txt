@@ -1,0 +1,9 @@
+Raw rows: 1540
+Removed 40 exact duplicate rows
+Standardized city and category text (trim spaces, consistent casing)
+Converted unit_price from text like 'Rs. 12,500' to numbers
+Parsed two mixed date formats; unparseable dates: 0
+Filled 60 missing quantities with the median (3)
+Filled 45 missing customer names with 'Unknown'
+Removed 6 rows with impossible quantities (>50 items per order)
+Clean rows: 1494

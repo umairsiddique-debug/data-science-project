@@ -1,0 +1,1541 @@
+order_id,order_date,customer_name,city,category,unit_price,quantity
+2127,2025-03-01,Customer 58,Karachi,Clothing,2375,4.0
+1838,2025-09-02,Customer 27,faisalabad,Clothing,5716,4.0
+1205,23/09/2025,Customer 284, Islamabad ,Home & Kitchen,13697,2.0
+1318,2025-03-16,Customer 132,Islamabad,Electronics,79182,3.0
+2414,2025-08-01,Customer 44,multan,Home & Kitchen,24797,5.0
+1572,2025-03-11,Customer 115,Lahore,Clothing,7993,4.0
+2088,2025-10-08,Customer 100,Karachi,Electronics,74844,1.0
+1478,2025-07-25,Customer 258,karachi,Clothing,5767,5.0
+1233,29/09/2025,Customer 124,Islamabad,Books,1844,1.0
+2329,18/10/2025,Customer 352,Multan,Clothing,4241,4.0
+1479,2025-08-20,Customer 367,Faisalabad,Books,2578,3.0
+1956,2025-08-02,Customer 55,Multan,Home & Kitchen,"Rs. 3,625",5.0
+1824,2025-08-23,Customer 257,Karachi,Home & Kitchen,3517,5.0
+1875,2025-02-13,Customer 151,Karachi,Home & Kitchen,19798,3.0
+1750,2025-03-26,Customer 145,Islamabad,Home & Kitchen,13683,1.0
+1762,2025-01-15,Customer 333,Lahore,Home & Kitchen,15733,2.0
+1892,2025-06-15,Customer 68,lahore,Clothing,6581,3.0
+1199,2025-11-28,Customer 354,islamabad,Home & Kitchen,19276,3.0
+1322,2025-03-19,Customer 363,Lahore,Books,1408,2.0
+2038,2025-03-31,Customer 132, Islamabad ,Electronics,52141,2.0
+1200,2025-02-14,Customer 373,Multan,home & kitchen,16983,3.0
+1871,2025-08-18,Customer 191,Islamabad,Home & Kitchen,"Rs. 24,039",1.0
+2242,2025-03-19,Customer 391, Karachi ,Clothing,2836,5.0
+2416,2025-06-29,,Faisalabad,Electronics,"Rs. 17,708",1.0
+1086,2025-07-06,Customer 135, Lahore ,Electronics,"Rs. 27,244",4.0
+2392,2025-07-27,,KARACHI,Clothing,3235,2.0
+1721,08/11/2025,Customer 35,islamabad,Electronics,"Rs. 11,344",3.0
+1855,2025-06-23,Customer 15,Faisalabad,Clothing,7994,4.0
+1070,2025-09-10,Customer 174,Karachi,Clothing,6936,2.0
+2076,2025-04-28,Customer 131,Lahore,Books,"Rs. 2,630",1.0
+1356,2025-10-25,Customer 98,Islamabad,Books,"Rs. 1,019",2.0
+1017,17/02/2025,Customer 342,Lahore,Clothing,4632,5.0
+1270,2025-12-14,Customer 228,Lahore,Electronics,81737,2.0
+1230,2025-01-02,Customer 106,Lahore,Home & Kitchen,19422,2.0
+1412,2025-01-15,Customer 91,Karachi,Clothing,4124,
+1051,2025-02-21,Customer 239,Islamabad,Books,"Rs. 1,390",1.0
+1170,2025-11-19,Customer 170,FAISALABAD,Books,2531,4.0
+2000,2025-03-14,Customer 96,lahore,Clothing,830,3.0
+2400,2025-04-29,Customer 116,Islamabad,Books,2954,
+2353,08/05/2025,,ISLAMABAD,Electronics,25213,3.0
+2184,2025-07-28,Customer 259,MULTAN,Clothing,6619,1.0
+2265,03/07/2025,Customer 302,Karachi,Electronics,8855,3.0
+1169,18/05/2025,Customer 255,Multan,Electronics,87065,2.0
+1319,2025-03-03,Customer 199,Multan,Home & Kitchen,18934,1.0
+2466,2025-12-03,Customer 40,Islamabad,Home & Kitchen,"Rs. 6,540",1.0
+2460,2025-05-02,Customer 369,Faisalabad,Electronics,62792,2.0
+1102,2025-05-12,Customer 396,Islamabad,Electronics,88717,
+1839,2025-06-02,Customer 275,Islamabad,Electronics,68622,1.0
+1267,2025-02-20,Customer 133,Faisalabad,Clothing,7714,2.0
+1217,12/11/2025,Customer 56,islamabad,Clothing,6824,2.0
+1639,2025-01-11,Customer 227,Islamabad,Home & Kitchen,7813,2.0
+1494,2025-02-18,Customer 204, Islamabad ,Electronics,40275,5.0
+1472,2025-01-10,Customer 270,Karachi,Electronics,60767,3.0
+1616,2025-06-03,Customer 179,Islamabad,Home & Kitchen,"Rs. 4,834",4.0
+1896,2025-09-16,Customer 369,Karachi,home & kitchen,"Rs. 4,111",4.0
+1894,2025-10-01,Customer 19,Multan,Clothing,1423,5.0
+1032,2025-07-22,Customer 155,Faisalabad,Clothing,1475,1.0
+1820,2025-10-20,Customer 388,karachi,Clothing,8259,1.0
+2264,2025-11-06,Customer 315,Karachi,Home & Kitchen,9657,1.0
+1566,2025-01-24,Customer 363,Karachi,Home & Kitchen,"Rs. 22,951",1.0
+2400,2025-04-29,Customer 116,Islamabad,Books,2954,
+2093,21/03/2025,Customer 67,LAHORE,Clothing,2925,5.0
+2426,2025-07-18,Customer 256,Karachi,Electronics,"Rs. 37,874",4.0
+1698,2025-04-01,Customer 366, Karachi ,Books,552,2.0
+1417,25/11/2025,Customer 195,MULTAN,Clothing,2935,5.0
+1071,2025-11-18,Customer 329,Multan,Electronics,"Rs. 18,399",
+1720,2025-09-02,Customer 260,Lahore,Clothing,3949,3.0
+1194,2025-01-10,Customer 124,Karachi,Books,2555,5.0
+2296,2025-05-22,Customer 145,Karachi,Electronics,"Rs. 52,803",4.0
+2283,2025-09-19,Customer 114,Multan,Electronics,10819,4.0
+2166,2025-02-11,Customer 373,Faisalabad,Home & Kitchen,"Rs. 16,141",4.0
+1816,2025-10-21,Customer 378,Multan,Books,"Rs. 1,299",2.0
+1084,2025-11-18,Customer 312,Lahore,Home & Kitchen,14659,3.0
+1934,2025-11-05,Customer 23,Karachi,Electronics,74011,
+1240,2025-10-25,Customer 252,Islamabad,Clothing,7286,4.0
+1062,2025-07-01,Customer 170,Multan,Clothing,2953,2.0
+2013,28/10/2025,Customer 34,Lahore,Electronics,22183,1.0
+2226,2025-11-08,Customer 396,Lahore,Clothing,"Rs. 3,414",2.0
+2056,2025-12-18,Customer 204,Karachi,Electronics,"Rs. 34,429",5.0
+1932,2025-05-20,Customer 3,Karachi,Home & Kitchen,7927,3.0
+1291,2025-09-18,Customer 102,Islamabad,Electronics,"Rs. 54,625",4.0
+1171,2025-12-20,Customer 51, Faisalabad ,Clothing,"Rs. 4,407",5.0
+2048,2025-06-23,Customer 120,Faisalabad,Books,2137,3.0
+1686,2025-09-20,Customer 46,Faisalabad,Home & Kitchen,"Rs. 7,894",2.0
+2456,2025-11-29,Customer 399,Lahore,Home & Kitchen,"Rs. 22,345",4.0
+1678,2025-06-22,Customer 70,Faisalabad,Clothing,5321,2.0
+1264,2025-07-29,Customer 366,Islamabad,Clothing,6932,5.0
+1792,2025-03-03,Customer 205,Lahore,Electronics,44022,4.0
+1005,31/07/2025,Customer 51,Islamabad,Electronics,28587,5.0
+2363,2025-06-28,Customer 77,Multan,Books,2829,3.0
+1957,19/05/2025,Customer 173,Islamabad,Home & Kitchen,19198,3.0
+2044,2025-08-21,Customer 38,Karachi,Electronics,54093,5.0
+1719,2025-03-02,Customer 247,Islamabad,Home & Kitchen,13200,2.0
+1889,07/07/2025,Customer 18,Islamabad,Electronics,43961,5.0
+1857,21/01/2025,Customer 100,Multan,Electronics,21711,3.0
+1624,2025-05-22,Customer 39,Lahore,Clothing,2968,5.0
+1329,30/09/2025,Customer 368,Lahore,Clothing,2713,5.0
+1741,03/04/2025,Customer 7,Lahore,Clothing,"Rs. 6,522",3.0
+1672,2025-03-21,Customer 227,Karachi,Clothing,7502,1.0
+2476,2025-09-30,Customer 36,Lahore,Clothing,"Rs. 5,590",3.0
+1966,2025-06-07,Customer 60,Lahore,Clothing,"Rs. 6,667",4.0
+2350,2025-06-23,Customer 117,Lahore,Electronics,56303,1.0
+1104,2025-08-07,Customer 270,Multan,Electronics,13123,
+1680,2025-01-12,Customer 298,Karachi,Clothing,8174,4.0
+2413,17/06/2025,Customer 286,Faisalabad,Books,339,4.0
+2348,2025-11-19,Customer 154,Karachi,Home & Kitchen,17361,4.0
+2411,2025-06-10,Customer 2,Islamabad,Home & Kitchen,"Rs. 9,393",3.0
+2016,2025-07-19,Customer 79,Multan,Books,Rs. 348,1.0
+2306,2025-09-24,Customer 53,lahore,Home & Kitchen,"Rs. 17,496",3.0
+1553,15/06/2025,Customer 392,Multan,Clothing,3778,1.0
+1378,2025-04-03,Customer 149,FAISALABAD,electronics,53125,5.0
+1621,08/06/2025,Customer 198,Multan,Home & Kitchen,"Rs. 9,399",3.0
+1189,24/06/2025,Customer 110,Faisalabad,Electronics,31017,4.0
+2134,2025-03-09,Customer 91,Karachi,Home & Kitchen,11979,4.0
+2124,2025-01-06,,Multan,Clothing,3002,
+1305,06/09/2025,Customer 94,Faisalabad,Books,2316,5.0
+2255,2025-07-08,Customer 377,Faisalabad,Clothing,7589,
+1344,2025-08-18,Customer 91,Lahore,Books,2661,4.0
+2442,2025-02-09,Customer 125,Lahore,Clothing,7893,1.0
+1325,25/10/2025,Customer 251,islamabad,Clothing,3819,4.0
+1486,2025-06-16,Customer 1,Lahore,Electronics,"Rs. 26,239",2.0
+1294,2025-01-26,Customer 148,Lahore,Clothing,956,1.0
+2084,2025-08-28,Customer 213,Lahore,Home & Kitchen,6865,1.0
+1891,2025-09-29,Customer 179,Lahore,Clothing,"Rs. 3,564",5.0
+2484,2025-12-25,Customer 301,Faisalabad,Electronics,67374,5.0
+1100,2025-11-15,Customer 269,faisalabad,Electronics,32363,500.0
+1596,2025-11-04,Customer 328, Faisalabad ,Clothing,"Rs. 2,540",2.0
+2169,01/05/2025,Customer 32,Faisalabad,Electronics,18685,4.0
+1443,2025-07-01,Customer 267,LAHORE,Books,1644,4.0
+1516,2025-10-02,Customer 171,Karachi,Electronics,"Rs. 22,858",
+2211,2025-07-22,Customer 26,Multan,Clothing,"Rs. 7,917",1.0
+1379,2025-09-15,Customer 79,faisalabad,Home & Kitchen,8981,2.0
+1265,27/12/2025,Customer 217,Karachi,Electronics,43211,1.0
+2117,05/01/2025,Customer 62,multan,Home & Kitchen,14693,2.0
+1304,2025-10-22,Customer 269,Multan,Clothing,2743,1.0
+1141,03/01/2025,Customer 367,Faisalabad,Electronics,"Rs. 33,663",5.0
+1195,2025-09-20,Customer 107,Lahore,Electronics,86930,4.0
+2128,2025-03-01,Customer 68,Islamabad,Clothing,2754,3.0
+2357,13/06/2025,Customer 205,Lahore,Clothing,7159,4.0
+2321,01/11/2025,Customer 81,Faisalabad,Home & Kitchen,"Rs. 2,379",3.0
+2286,2025-08-21,Customer 331,Lahore,Clothing,"Rs. 1,414",5.0
+2089,25/05/2025,Customer 46, Multan ,Clothing,1441,3.0
+1979,2025-04-13,Customer 135,Lahore,Clothing,2616,2.0
+1931,2025-10-20,Customer 53,Lahore,Home & Kitchen,"Rs. 16,801",2.0
+2135,2025-06-14,Customer 113,multan,Clothing,6223,4.0
+1912,2025-05-29,Customer 323,Lahore,Clothing,1468,3.0
+2052,2025-08-19,Customer 300,Multan,Clothing,6753,5.0
+1609,28/04/2025,Customer 107,Karachi,Clothing,7883,3.0
+1734,2025-05-25,Customer 40,Faisalabad,Electronics,41722,
+2055,2025-01-28,Customer 356, Multan ,Clothing,7641,5.0
+2188,2025-08-10,Customer 26,Karachi,Clothing,5895,2.0
+2069,21/05/2025,Customer 20,Karachi,Books,1068,5.0
+2489,10/06/2025,,Multan,Home & Kitchen,16434,4.0
+2073,28/02/2025,Customer 212,Lahore,Home & Kitchen,17186,1.0
+1182,2025-01-14,Customer 300,Karachi,Clothing,1341,5.0
+1350,2025-01-23,Customer 330,Islamabad,Electronics,54451,3.0
+1374,2025-01-12,Customer 75,Lahore,Clothing,4155,3.0
+1928,2025-05-04,Customer 358,karachi,Clothing,6217,4.0
+2279,2025-09-15,Customer 11,multan,Clothing,6856,5.0
+2310,2025-06-21,Customer 54, Islamabad ,Clothing,3791,1.0
+1403,2025-06-09,Customer 59,Faisalabad,Clothing,8305,3.0
+2254,2025-10-25,Customer 228,Islamabad,Home & Kitchen,2425,2.0
+1569,11/12/2025,Customer 89,Faisalabad,Home & Kitchen,10827,4.0
+1927,2025-01-23,Customer 347,Faisalabad,Clothing,3479,
+1132,2025-03-29,Customer 138,Karachi,Home & Kitchen,13426,5.0
+2338,2025-04-10,Customer 176,Multan,Clothing,2470,5.0
+2105,01/07/2025,Customer 281,Multan,Clothing,3329,2.0
+1476,2025-03-20,Customer 183,Karachi,Clothing,"Rs. 6,591",
+1906,2025-10-26,Customer 158,Islamabad,Clothing,"Rs. 6,235",4.0
+1571,2025-10-25,Customer 316,Multan,Home & Kitchen,"Rs. 10,769",1.0
+2318,2025-04-22,Customer 267,Islamabad,Home & Kitchen,17266,2.0
+1333,05/03/2025,Customer 62,Multan,Books,560,5.0
+2333,11/05/2025,Customer 357,faisalabad,Clothing,3338,1.0
+2270,2025-10-07,Customer 195,multan,Clothing,7452,1.0
+1636,2025-05-22,Customer 37,Faisalabad,Clothing,"Rs. 5,879",5.0
+1826,2025-12-13,Customer 268,Islamabad,Electronics,"Rs. 11,137",1.0
+1358,2025-09-24,Customer 55, Lahore ,Electronics,29325,5.0
+1122,2025-08-09,Customer 114,Islamabad,Electronics,26141,5.0
+1844,2025-10-08,Customer 214,Multan,Electronics,29852,1.0
+1745,18/07/2025,Customer 266,Faisalabad,Clothing,5205,3.0
+1158,2025-07-27,Customer 334,Islamabad,Books,2355,4.0
+1198,2025-01-12,Customer 74,Islamabad,Home & Kitchen,21398,3.0
+2390,2025-01-30,Customer 33,Multan,Clothing,5066,3.0
+2224,2025-09-06,Customer 131,Karachi,Home & Kitchen,21751,3.0
+2468,2025-01-26,Customer 365,multan,Electronics,83049,4.0
+1066,2025-01-05,,LAHORE,Home & Kitchen,"Rs. 14,036",3.0
+2349,28/10/2025,Customer 213,Islamabad,Home & Kitchen,8782,1.0
+1289,17/05/2025,Customer 186,karachi,Books,885,4.0
+1549,13/11/2025,Customer 287,Multan,home & kitchen,9238,5.0
+1028,2025-06-12,Customer 239,karachi,Home & Kitchen,6003,2.0
+1782,2025-09-16,Customer 186,Faisalabad,Home & Kitchen,13068,3.0
+1108,2025-05-22,Customer 338,Islamabad,Books,1086,4.0
+1717,10/12/2025,Customer 251,Karachi,Electronics,37958,2.0
+1151,2025-11-05,Customer 85,Faisalabad,Clothing,"Rs. 7,952",2.0
+1041,20/06/2025,Customer 303,Islamabad,Books,"Rs. 2,828",1.0
+2168,2025-04-26,Customer 397,Islamabad,Books,2924,2.0
+2421,19/11/2025,Customer 276,Karachi,Clothing,"Rs. 7,085",4.0
+1604,2025-03-09,Customer 243,lahore,Home & Kitchen,15277,1.0
+2368,2025-10-05,Customer 42,Faisalabad,Clothing,5332,1.0
+1862,2025-09-24,Customer 100,Faisalabad,Clothing,2362,
+1850,2025-01-06,Customer 2,Karachi,Books,1539,5.0
+2160,2025-03-20,Customer 51,Lahore,Home & Kitchen,13996,3.0
+1394,2025-01-08,Customer 121,Multan,Clothing,4670,5.0
+1578,2025-10-01,Customer 160,Lahore,Electronics,65805,2.0
+1714,2025-11-11,Customer 93,Karachi,Electronics,70510,4.0
+2399,2025-10-13,Customer 50,Karachi,Clothing,8411,3.0
+1550,2025-05-18,Customer 362,islamabad,Books,2973,4.0
+1222,2025-10-07,Customer 217,KARACHI,Books,2352,5.0
+1588,2025-08-24,,Islamabad,Home & Kitchen,7611,2.0
+2122,2025-06-23,Customer 331,Faisalabad,Home & Kitchen,11060,5.0
+1886,2025-03-13,Customer 363,Islamabad,Electronics,"Rs. 17,999",2.0
+1269,02/02/2025,Customer 259,Lahore,Clothing,8753,2.0
+2425,29/10/2025,Customer 62,Lahore,Clothing,5672,4.0
+1430,2025-10-19,Customer 262,FAISALABAD,Electronics,21189,3.0
+1004,2025-11-24,Customer 325,Lahore,Electronics,85377,3.0
+1074,2025-05-15,Customer 179,Faisalabad,Clothing,7421,4.0
+1805,05/08/2025,Customer 20,Karachi,Clothing,1851,5.0
+1670,2025-11-30,Customer 378,Karachi,Clothing,4204,1.0
+1007,2025-11-01,Customer 163,Karachi,electronics,64392,3.0
+1088,2025-11-06,Customer 334,Islamabad,Home & Kitchen,24127,5.0
+2183,2025-05-22,Customer 230,Multan,Clothing,1971,5.0
+1505,19/04/2025,Customer 167,faisalabad,Books,563,3.0
+1958,2025-06-03,Customer 239,Karachi,Clothing,4688,1.0
+1726,2025-04-14,Customer 349,Islamabad,Clothing,"Rs. 8,571",5.0
+1149,14/07/2025,Customer 393,Islamabad,Home & Kitchen,16582,5.0
+1317,24/09/2025,Customer 394,Multan,Home & Kitchen,12234,3.0
+1161,25/07/2025,Customer 318,Karachi,Home & Kitchen,"Rs. 16,076",5.0
+2202,2025-11-07,Customer 156,Karachi,Electronics,16588,4.0
+2389,06/03/2025,Customer 168,Karachi,Home & Kitchen,13809,1.0
+2032,2025-06-12,Customer 52,Multan,Electronics,35389,4.0
+1987,2025-04-24,Customer 338, Faisalabad ,Electronics,22474,3.0
+2376,2025-06-21,Customer 337,Islamabad,Electronics,"Rs. 84,352",2.0
+1248,2025-07-07,Customer 244,FAISALABAD,Electronics,67032,5.0
+1113,20/05/2025,Customer 120,Karachi,Home & Kitchen,9482,1.0
+2057,07/05/2025,Customer 210,Lahore,Clothing,1555,3.0
+1082,2025-04-08,Customer 159,lahore,Clothing,7198,5.0
+1867,2025-05-27,Customer 397,Karachi,Home & Kitchen,3735,1.0
+1145,01/07/2025,Customer 47,faisalabad,Electronics,66981,
+1444,2025-03-14,Customer 17,Lahore,Clothing,1047,2.0
+2498,2025-11-15,Customer 285,Lahore,Books,1491,5.0
+2373,16/04/2025,Customer 285,Karachi,Home & Kitchen,22127,5.0
+1980,2025-11-21,Customer 212,Lahore,Clothing,4255,4.0
+2232,2025-10-15,Customer 270,Multan,Clothing,5389,3.0
+2118,2025-03-09,Customer 332,Karachi,Home & Kitchen,13600,2.0
+1856,2025-05-30,Customer 373,lahore,Clothing,"Rs. 8,878",3.0
+1138,2025-12-20,Customer 276,Islamabad,Electronics,75334,5.0
+2250,2025-09-14,Customer 321,Multan,electronics,53854,2.0
+1500,2025-05-18,Customer 117,Karachi,Electronics,74565,2.0
+2257,30/11/2025,Customer 202,Faisalabad,Home & Kitchen,4181,1.0
+1457,30/11/2025,Customer 140,Islamabad,Clothing,6376,3.0
+2204,2025-10-03,Customer 122,Lahore,Home & Kitchen,12114,5.0
+2039,2025-05-13,Customer 56,Lahore,Clothing,1782,4.0
+1426,2025-02-11,Customer 306, Karachi ,Clothing,"Rs. 7,026",2.0
+1977,10/10/2025,Customer 365,Islamabad,Clothing,1148,1.0
+1002,2025-08-17,Customer 81,Islamabad,Home & Kitchen,7957,4.0
+1983,2025-05-03,Customer 177,Karachi,Books,2744,3.0
+2337,15/08/2025,Customer 62,Lahore,Books,569,1.0
+1473,29/06/2025,Customer 291,Karachi,Clothing,1259,1.0
+2178,2025-08-12,Customer 156,Lahore,Clothing,4419,1.0
+2301,24/07/2025,Customer 42,LAHORE,Home & Kitchen,"Rs. 12,597",3.0
+2388,2025-02-25,Customer 307,Islamabad,Electronics,9304,4.0
+2146,2025-12-04,Customer 176,Lahore,Clothing,"Rs. 3,955",3.0
+1353,02/01/2025,Customer 160,Karachi,Clothing,3576,
+2142,2025-10-26,,Multan,Clothing,3584,1.0
+1819,2025-08-02,Customer 250,Faisalabad,Clothing,6127,3.0
+1188,2025-07-19,Customer 89, Karachi ,Clothing,3610,2.0
+1793,30/01/2025,Customer 389,faisalabad,Electronics,63954,4.0
+2440,2025-07-24,Customer 79,Multan,Home & Kitchen,2591,1.0
+2159,2025-12-12,Customer 354,Multan,Books,792,3.0
+2490,2025-10-22,Customer 191,Karachi,Clothing,3316,4.0
+1249,01/02/2025,Customer 345,Karachi,Books,1520,2.0
+2152,2025-01-19,Customer 382,Islamabad,Home & Kitchen,10824,3.0
+1555,2025-08-30,Customer 35,Karachi,Home & Kitchen,16107,3.0
+1181,18/09/2025,Customer 229,multan,Clothing,"Rs. 5,815",1.0
+1938,2025-06-13,,Multan,Clothing,4407,3.0
+1834,2025-11-01,Customer 323, Karachi ,Clothing,5690,1.0
+1709,04/11/2025,Customer 340,Multan,Books,2553,1.0
+1900,2025-10-22,Customer 109,Islamabad,Home & Kitchen,17310,1.0
+2030,2025-10-26,Customer 376,Faisalabad,Books,1158,1.0
+1187,2025-10-05,Customer 285,Multan,Books,1110,1.0
+1501,22/04/2025,Customer 373,Islamabad,Books,"Rs. 2,160",5.0
+1390,2025-03-02,Customer 151,Faisalabad,Clothing,6360,3.0
+1593,21/08/2025,Customer 108,Multan,Clothing,2740,1.0
+2010,2025-10-08,Customer 164,Islamabad,Electronics,24254,4.0
+1860,2025-07-11,Customer 154,Karachi,Clothing,2879,3.0
+1807,2025-04-18,Customer 226,ISLAMABAD,Books,2040,500.0
+1167,2025-01-18,Customer 147,Karachi,Books,1725,2.0
+1801,21/12/2025,Customer 256,Karachi,Home & Kitchen,"Rs. 5,584",5.0
+1087,2025-12-10,Customer 373,Karachi,Home & Kitchen,16911,4.0
+1363,2025-09-11,Customer 332,Faisalabad,Clothing,1202,5.0
+1899,2025-06-05,Customer 283,Karachi,Electronics,85086,1.0
+1914,2025-07-23,Customer 365,Karachi,Clothing,2536,5.0
+1761,17/10/2025,Customer 24,Faisalabad,Clothing,"Rs. 7,551",4.0
+2307,2025-06-28,Customer 310,Islamabad,Clothing,6811,2.0
+1752,2025-12-21,Customer 340,Islamabad,Home & Kitchen,12473,2.0
+1124,2025-08-21,Customer 397,Lahore,Books,1645,2.0
+2347,2025-11-09,Customer 10,Multan,Electronics,81961,5.0
+1244,2025-08-18,Customer 23,islamabad,Books,2208,2.0
+1924,2025-10-03,,FAISALABAD,Books,1464,2.0
+2330,2025-06-20,Customer 139,Lahore,Clothing,1221,2.0
+2043,2025-04-09,Customer 383,Lahore,Books,2730,
+1232,2025-10-02,Customer 110,Karachi,Home & Kitchen,12043,4.0
+2186,2025-12-14,Customer 317,Multan,Books,"Rs. 1,816",2.0
+1990,2025-09-08,Customer 138,Karachi,Electronics,21249,3.0
+1351,2025-09-05,Customer 249,Faisalabad,Books,"Rs. 1,980",4.0
+2438,2025-09-08,Customer 119,Islamabad,Home & Kitchen,20643,4.0
+1615,2025-05-05,Customer 298,Faisalabad,Clothing,3528,2.0
+1491,2025-08-04,Customer 20,Multan,Electronics,"Rs. 9,310",1.0
+1647,2025-11-29,Customer 109, Multan ,Clothing,7095,5.0
+1263,2025-11-13,Customer 358,Karachi,Electronics,25723,1.0
+1058,2025-08-18,Customer 177,Multan,Clothing,7136,5.0
+1250,2025-09-22,Customer 112,Multan,Electronics,32226,1.0
+1029,24/06/2025,Customer 303,Lahore,Books,1930,1.0
+1657,09/02/2025,Customer 63,Lahore,Home & Kitchen,3525,2.0
+1020,2025-06-20,Customer 381,Multan,Clothing,2356,2.0
+2078,2025-10-08,Customer 11,Multan,Books,1603,2.0
+1530,2025-02-17,Customer 72,Karachi,Clothing,8219,1.0
+1465,25/04/2025,Customer 333,Lahore,Books,1482,3.0
+1688,2025-06-16,Customer 141,Lahore,Clothing,6191,5.0
+1936,2025-10-14,Customer 397, Karachi ,Clothing,"Rs. 6,187",4.0
+1686,2025-09-20,Customer 46,Faisalabad,Home & Kitchen,"Rs. 7,894",2.0
+1212,2025-05-06,Customer 276,Faisalabad,Home & Kitchen,7426,4.0
+1523,2025-03-14,Customer 285,multan,Home & Kitchen,16990,2.0
+1582,2025-02-15,Customer 3,Islamabad,Clothing,6274,4.0
+2200,2025-06-03,Customer 346,Islamabad,Clothing,7849,4.0
+1797,24/05/2025,Customer 279,Faisalabad,Clothing,6958,4.0
+2096,2025-06-09,Customer 196,Islamabad,Clothing,"Rs. 4,157",5.0
+1788,2025-09-26,Customer 150,Lahore,Home & Kitchen,6612,5.0
+1052,2025-07-07,Customer 171, Faisalabad ,Electronics,66549,2.0
+2249,19/09/2025,Customer 44,FAISALABAD,Electronics,34860,5.0
+1607,2025-08-04,Customer 90,Faisalabad,Electronics,84060,
+1585,21/01/2025,Customer 387,Islamabad,Clothing,8440,1.0
+1059,2025-06-11,Customer 85,Lahore,Clothing,7597,1.0
+1744,2025-02-11,Customer 252,Multan,Clothing,4051,4.0
+1382,2025-03-10,Customer 266,Lahore,Clothing,7237,2.0
+1611,2025-03-17,Customer 108,Islamabad,Clothing,"Rs. 5,782",2.0
+1049,12/06/2025,Customer 117,Multan,Home & Kitchen,21828,4.0
+2086,2025-08-15,Customer 130,Faisalabad,Electronics,"Rs. 58,006",4.0
+1985,26/04/2025,Customer 345,Karachi,Clothing,1375,5.0
+1043,2025-11-05,Customer 53,Islamabad,Books,794,1.0
+2320,2025-01-29,Customer 360,Lahore,Electronics,43694,4.0
+1917,03/03/2025,Customer 142,Lahore,Electronics,26985,
+1579,2025-08-21,Customer 164, Lahore ,Home & Kitchen,18591,1.0
+2101,20/05/2025,Customer 231,Faisalabad,Clothing,"Rs. 2,036",3.0
+1877,26/01/2025,Customer 245,Lahore,Home & Kitchen,24578,5.0
+1127,2025-12-16,Customer 230,islamabad,Home & Kitchen,19873,5.0
+1425,25/02/2025,Customer 122,Multan,Books,1915,4.0
+1810,2025-02-03,Customer 216,Karachi,Electronics,47062,2.0
+1603,2025-03-14,Customer 249,Faisalabad,Electronics,20368,5.0
+2001,29/12/2025,Customer 44,Lahore,Books,"Rs. 1,277",3.0
+2171,2025-11-08,Customer 241,lahore,Clothing,"Rs. 3,789",2.0
+1313,19/04/2025,Customer 388,MULTAN,Books,2780,3.0
+1778,2025-10-30,,Faisalabad,Home & Kitchen,9273,2.0
+2221,04/06/2025,Customer 237,Lahore,Home & Kitchen,"Rs. 22,706",4.0
+2007,2025-02-28,Customer 202,Karachi,Clothing,6946,2.0
+2462,2025-03-12,Customer 3,Lahore,Books,2064,1.0
+1302,2025-04-02,Customer 170,Islamabad,Clothing,2057,1.0
+2110,2025-03-05,Customer 336,Islamabad,Books,706,2.0
+1120,2025-08-04,Customer 243, Lahore ,Electronics,68650,5.0
+1288,2025-11-17,Customer 175,Faisalabad,Clothing,4613,4.0
+2319,2025-07-05,Customer 198,Karachi,Home & Kitchen,3054,1.0
+2391,2025-01-26,Customer 151,Lahore,Clothing,"Rs. 5,968",3.0
+1563,2025-05-02,Customer 108,Karachi,Electronics,32756,3.0
+2053,02/03/2025,Customer 137,Multan,Home & Kitchen,15127,2.0
+1340,2025-12-17,Customer 328,Islamabad,Clothing,8339,1.0
+2266,2025-01-31,Customer 352,Faisalabad,Books,Rs. 825,1.0
+1031,2025-08-01,Customer 113,Karachi,Home & Kitchen,"Rs. 6,921",3.0
+1415,2025-06-20,Customer 83,multan,Electronics,83846,
+1711,2025-03-03,Customer 39,Faisalabad,Electronics,"Rs. 69,472",5.0
+1202,2025-12-20,Customer 3,Lahore,Electronics,84036,2.0
+1872,2025-01-15,Customer 275,FAISALABAD,Home & Kitchen,22894,2.0
+1728,2025-07-08,Customer 175,Islamabad,Home & Kitchen,5844,1.0
+1065,29/12/2025,Customer 358,Karachi,Clothing,1909,2.0
+1708,2025-07-03,Customer 230,Islamabad,Clothing,8468,4.0
+1878,2025-07-21,Customer 203,Lahore,Clothing,1815,
+1179,2025-03-19,Customer 363,Multan,Books,1680,5.0
+1841,16/01/2025,Customer 48,Karachi,Clothing,"Rs. 5,822",3.0
+1229,23/04/2025,,Lahore,Clothing,7322,1.0
+2265,03/07/2025,Customer 302,Karachi,Electronics,8855,3.0
+1081,14/07/2025,Customer 57,Karachi,Home & Kitchen,"Rs. 12,115",4.0
+1510,2025-05-01,Customer 29,Karachi,Books,1315,4.0
+1339,2025-02-15,Customer 212,MULTAN,Electronics,30016,5.0
+1499,2025-07-11,Customer 311,Islamabad,Electronics,25071,3.0
+1361,02/12/2025,Customer 292,faisalabad,Electronics,"Rs. 8,812",2.0
+2130,2025-04-09,Customer 315,Lahore,Electronics,16459,4.0
+1375,2025-06-08,Customer 53, Lahore ,Books,2554,4.0
+2080,2025-06-28,Customer 153,KARACHI,Clothing,1267,5.0
+1328,2025-02-11,Customer 354,Multan,Home & Kitchen,20020,3.0
+2239,2025-01-18,Customer 239,Multan,Clothing,6405,2.0
+1285,31/10/2025,Customer 367,Multan,Electronics,46492,4.0
+2294,2025-09-12,Customer 399,Multan,Clothing,7659,
+1944,2025-05-23,Customer 332,Lahore,Books,2947,5.0
+1704,2025-02-15,Customer 380,Faisalabad,Electronics,34577,3.0
+1401,23/08/2025,Customer 288,Faisalabad,Clothing,"Rs. 2,630",4.0
+1210,2025-11-15,Customer 153,Lahore,Electronics,39883,2.0
+1881,16/10/2025,Customer 83,Multan,Clothing,"Rs. 8,451",1.0
+2158,2025-10-09,Customer 280,MULTAN,Home & Kitchen,4103,5.0
+1098,2025-07-05,Customer 211,Islamabad,Electronics,85282,1.0
+1284,2025-07-31,Customer 34,Karachi,Electronics,61633,1.0
+1232,2025-10-02,Customer 110,Karachi,Home & Kitchen,12043,4.0
+1632,2025-10-31,Customer 221,Faisalabad,Electronics,26015,1.0
+2458,2025-01-17,Customer 172,Faisalabad,Clothing,2305,5.0
+2372,2025-04-07,Customer 169,Lahore,Clothing,7476,3.0
+2092,2025-05-06,Customer 112,Faisalabad,Home & Kitchen,2024,5.0
+2235,2025-01-29,Customer 26,Lahore,Home & Kitchen,6402,3.0
+1884,2025-03-23,Customer 105,Karachi,Home & Kitchen,4115,5.0
+2137,23/02/2025,Customer 68,Islamabad,Clothing,4655,5.0
+2260,2025-01-13,Customer 392,Lahore,Electronics,80055,4.0
+2071,2025-10-22,Customer 359,Karachi,Home & Kitchen,"Rs. 15,858",2.0
+1911,2025-06-02,Customer 110,KARACHI,Clothing,"Rs. 1,052",5.0
+1676,2025-01-25,Customer 129,karachi,Books,"Rs. 2,389",3.0
+1643,2025-02-16,Customer 350,Lahore,Home & Kitchen,18688,4.0
+1362,2025-11-30,Customer 201,Karachi,Clothing,1624,4.0
+2369,04/10/2025,Customer 273,karachi,Home & Kitchen,20377,4.0
+1594,2025-12-09,Customer 118,Islamabad,Clothing,7636,5.0
+2387,2025-01-05,Customer 399,multan,Clothing,8638,4.0
+1336,2025-08-29,Customer 129,Islamabad,Clothing,"Rs. 2,770",1.0
+1133,20/01/2025,Customer 337,Islamabad,Electronics,53803,5.0
+1922,2025-06-20,Customer 70,Islamabad,Clothing,2934,1.0
+1354,2025-10-06,Customer 83,Karachi,Home & Kitchen,7785,1.0
+1073,21/09/2025,Customer 285,islamabad,Home & Kitchen,16470,
+1575,2025-10-01,Customer 125,Karachi,Home & Kitchen,5001,3.0
+1144,2025-04-20,Customer 364,FAISALABAD,Clothing,4631,5.0
+1926,2025-07-03,Customer 193,Faisalabad,Electronics,"Rs. 76,402",5.0
+1784,2025-11-07,Customer 315,karachi,Clothing,2624,2.0
+2021,08/07/2025,Customer 121, Lahore ,Clothing,"Rs. 2,339",3.0
+1488,2025-08-28,Customer 348,Islamabad,Clothing,4306,1.0
+1381,13/12/2025,Customer 22,Islamabad,Clothing,"Rs. 8,164",2.0
+2429,26/04/2025,Customer 366, Faisalabad ,Home & Kitchen,19589,2.0
+1290,2025-05-31,Customer 35, Lahore ,Electronics,45877,2.0
+1315,2025-08-14,Customer 191,Faisalabad,Clothing,5831,5.0
+2273,29/11/2025,Customer 78,Lahore,Home & Kitchen,18478,4.0
+1825,27/10/2025,Customer 376,Islamabad,Electronics,73802,5.0
+2285,09/12/2025,Customer 171,Lahore,Clothing,1896,1.0
+1730,2025-08-18,Customer 275,karachi,Home & Kitchen,2915,4.0
+1076,2025-01-02,Customer 198,Multan,Home & Kitchen,"Rs. 3,745",1.0
+1335,2025-06-16,Customer 3,Islamabad,Electronics,71871,1.0
+1209,08/06/2025,Customer 296,MULTAN,Clothing,6827,3.0
+2478,2025-06-09,Customer 145,Multan,Clothing,3827,2.0
+1408,2025-03-11,Customer 108,Lahore,Books,2105,5.0
+2361,05/01/2025,Customer 302, Islamabad ,Electronics,"Rs. 37,696",4.0
+2267,2025-03-13,Customer 398,Islamabad,Clothing,2918,5.0
+2205,03/02/2025,Customer 196,Karachi,Electronics,9978,5.0
+2470,2025-03-04,Customer 165,LAHORE,Books,407,3.0
+1155,2025-08-10,Customer 291,Faisalabad,Home & Kitchen,9840,4.0
+1671,2025-10-02,Customer 122,Multan,Clothing,"Rs. 1,170",4.0
+1176,2025-05-18,Customer 290,Karachi,Electronics,"Rs. 61,440",1.0
+1008,2025-03-24,Customer 359,Multan,Electronics,81383,3.0
+2194,2025-01-07,Customer 217,Islamabad,Clothing,8408,2.0
+2379,2025-10-02,Customer 152,LAHORE,Home & Kitchen,10173,1.0
+2475,2025-08-02,Customer 19,Karachi,Books,924,4.0
+1153,26/06/2025,Customer 235,Lahore,Books,2942,2.0
+1586,2025-10-19,Customer 293,lahore,Home & Kitchen,"Rs. 14,187",4.0
+1251,2025-03-26,Customer 224,Lahore,Books,"Rs. 1,429",3.0
+2176,2025-12-28,Customer 179,Multan,Electronics,"Rs. 50,524",5.0
+1449,07/04/2025,Customer 153,Islamabad,Electronics,65265,2.0
+1239,2025-11-06,Customer 83, Faisalabad ,Electronics,50904,1.0
+1360,2025-02-11,Customer 169,Islamabad,clothing,5027,2.0
+1079,2025-08-31,Customer 282,LAHORE,Clothing,2671,1.0
+1228,2025-12-07,Customer 237,Lahore,Home & Kitchen,24235,5.0
+2443,2025-10-30,Customer 292,Lahore,Clothing,4948,3.0
+1649,17/05/2025,Customer 201,multan,Electronics,70597,3.0
+1117,30/07/2025,Customer 392,Faisalabad,Electronics,87216,3.0
+1324,2025-12-01,Customer 83, Lahore ,Clothing,2950,4.0
+1147,2025-02-03,Customer 184,Lahore,Home & Kitchen,24829,4.0
+1440,2025-10-07,Customer 307,Multan,Books,1593,1.0
+2467,2025-12-10,Customer 68,Karachi,Clothing,6145,3.0
+1897,09/02/2025,Customer 301,Faisalabad,Clothing,8878,3.0
+1174,2025-07-27,Customer 141,Islamabad,Electronics,32636,1.0
+2103,2025-03-26,Customer 55,Lahore,Home & Kitchen,10576,500.0
+2461,13/09/2025,Customer 147,Islamabad,Clothing,"Rs. 7,026",4.0
+1047,2025-02-11,Customer 381,Lahore,Clothing,3766,3.0
+1707,2025-12-27,Customer 222,Lahore,Books,2358,2.0
+2313,02/06/2025,Customer 238,Karachi,Electronics,81451,
+1808,2025-07-07,Customer 109,Lahore,Home & Kitchen,18750,2.0
+1148,2025-08-30,Customer 101,Faisalabad,Clothing,967,5.0
+1415,2025-06-20,Customer 83,multan,Electronics,83846,
+1154,2025-12-11,Customer 126,karachi,Home & Kitchen,11237,4.0
+1668,2025-03-11,Customer 302,Multan,Clothing,7443,5.0
+1690,2025-01-21,Customer 250,ISLAMABAD,Electronics,39088,3.0
+1428,2025-08-17,Customer 67,Multan,Books,2705,4.0
+1165,31/03/2025,Customer 112,Faisalabad,Electronics,73254,5.0
+1689,24/09/2025,Customer 55,Multan,Clothing,2336,4.0
+1748,2025-12-10,Customer 228,islamabad,Clothing,2716,5.0
+1988,2025-06-30,Customer 37,Lahore,Books,1464,4.0
+2112,2025-04-14,Customer 142,Faisalabad,Books,1885,4.0
+1587,2025-06-14,Customer 116,Lahore,Home & Kitchen,6035,2.0
+1769,07/07/2025,Customer 99,Islamabad,Clothing,4135,500.0
+2303,2025-03-25,Customer 359,Faisalabad,Electronics,77674,1.0
+1387,2025-04-22,Customer 125,Multan,Electronics,61169,4.0
+1236,2025-02-19,Customer 145,Lahore,Clothing,"Rs. 3,006",4.0
+1123,2025-06-12,Customer 199,Karachi,Electronics,16107,3.0
+1096,2025-07-17,Customer 306,Islamabad,Home & Kitchen,"Rs. 10,429",1.0
+1211,2025-09-07,Customer 56,Lahore,Clothing,"Rs. 6,832",5.0
+1046,2025-08-12,Customer 351,islamabad,Clothing,"Rs. 6,251",4.0
+1493,04/11/2025,Customer 78,Lahore,Clothing,4963,3.0
+2485,06/10/2025,Customer 249,Karachi,Clothing,2910,2.0
+1613,23/02/2025,Customer 387,karachi,Home & Kitchen,9093,1.0
+1163,2025-10-01,Customer 40,islamabad,Home & Kitchen,13454,3.0
+1383,2025-12-21,Customer 40,Faisalabad,Clothing,6304,2.0
+1890,2025-03-14,Customer 287,Lahore,Electronics,33393,1.0
+2259,2025-05-08,Customer 257, Multan ,Clothing,7089,4.0
+1459,2025-09-08,Customer 8,Karachi,Clothing,1562,4.0
+1627,2025-01-08,Customer 34,Multan,Home & Kitchen,10568,5.0
+2366,2025-05-15,Customer 374,KARACHI,Clothing,"Rs. 7,113",1.0
+2023,2025-10-20,Customer 74,Karachi,Books,749,5.0
+2174,2025-12-01,Customer 50, Faisalabad ,Clothing,1999,5.0
+2371,2025-05-20,Customer 299,Karachi,Clothing,"Rs. 1,558",3.0
+1854,2025-06-21,Customer 351,Karachi,Electronics,80562,1.0
+1191,2025-06-13,Customer 17,Karachi,Clothing,"Rs. 2,531",5.0
+1842,2025-07-21,Customer 258,Multan,Home & Kitchen,11034,4.0
+1823,2025-10-20,Customer 67,Multan,Home & Kitchen,12096,1.0
+1887,2025-04-14,Customer 202,Lahore,Home & Kitchen,24405,
+2218,2025-12-05,,Faisalabad,Electronics,13755,2.0
+1959,2025-02-10,Customer 14,Faisalabad,Electronics,89251,3.0
+1964,2025-04-17,Customer 121,multan,Clothing,7271,2.0
+1256,2025-05-13,Customer 202, Islamabad ,Clothing,"Rs. 3,224",4.0
+1092,2025-09-28,,LAHORE,Clothing,3558,5.0
+1843,2025-07-14,Customer 220,Islamabad,Electronics,38030,3.0
+1935,2025-02-02,Customer 16,Karachi,Electronics,14861,2.0
+2358,2025-11-12,Customer 284,Faisalabad,Books,1273,4.0
+1567,2025-03-26,Customer 285,Multan,Clothing,4752,5.0
+1371,2025-04-19,Customer 388,Faisalabad,Home & Kitchen,"Rs. 18,085",4.0
+2445,04/09/2025,Customer 128,Karachi,Books,1702,3.0
+2304,2025-03-16,Customer 168,Faisalabad,Electronics,89630,3.0
+1597,02/02/2025,Customer 290,Islamabad,Electronics,80576,5.0
+1424,2025-04-27,,multan,Books,767,5.0
+1348,2025-03-09,Customer 301,Karachi,Clothing,4472,1.0
+1903,2025-10-29,Customer 256,Lahore,Electronics,80667,3.0
+1422,2025-05-04,Customer 322,Faisalabad,Home & Kitchen,13912,2.0
+1633,03/04/2025,Customer 121,Lahore,Clothing,2451,5.0
+1746,2025-12-24,Customer 292,Lahore,Home & Kitchen,"Rs. 7,314",2.0
+2155,2025-12-25,Customer 208,Lahore,Books,1796,5.0
+1781,01/11/2025,Customer 58,ISLAMABAD,Clothing,"Rs. 3,208",4.0
+1870,2025-12-07,Customer 279,Karachi,Home & Kitchen,24230,3.0
+2436,2025-07-17,Customer 51,Multan,Electronics,"Rs. 48,817",1.0
+2207,2025-07-12,Customer 351,lahore,Home & Kitchen,22478,5.0
+1297,01/03/2025,Customer 379,Faisalabad,Electronics,88889,5.0
+1675,2025-02-23,Customer 75,Faisalabad,Home & Kitchen,5201,3.0
+1116,2025-05-19,Customer 238,Karachi,Electronics,"Rs. 26,330",2.0
+2494,2025-10-13,Customer 279,Lahore,Home & Kitchen,14020,1.0
+1812,2025-12-19,Customer 283,Islamabad,Clothing,6596,4.0
+1469,20/02/2025,Customer 224,lahore,Clothing,7645,4.0
+2420,2025-08-14,Customer 139,Karachi,Books,1587,4.0
+1451,2025-10-17,Customer 266,islamabad,electronics,"Rs. 44,538",3.0
+1540,2025-10-31,Customer 232,Karachi,Clothing,6661,5.0
+2140,2025-06-02,Customer 374, Karachi ,Clothing,8612,4.0
+2209,02/06/2025,Customer 258,Lahore,Books,1045,1.0
+1731,2025-06-25,Customer 397,Karachi,Electronics,"Rs. 13,400",2.0
+1515,2025-05-06,Customer 217,Islamabad,Books,1503,3.0
+1483,2025-03-01,Customer 371,Faisalabad,Electronics,26533,1.0
+1822,2025-09-14,Customer 1,Lahore,Clothing,3492,4.0
+1882,2025-08-05,Customer 158,Multan,Electronics,13803,5.0
+1948,2025-07-31,Customer 237,Karachi,Home & Kitchen,22647,5.0
+1388,2025-08-04,Customer 259,lahore,clothing,5308,1.0
+1203,2025-02-09,Customer 91,Islamabad,Home & Kitchen,12023,4.0
+1503,2025-08-30,Customer 32,Islamabad,Clothing,6627,3.0
+1893,01/11/2025,Customer 344,Multan,Electronics,38056,1.0
+2197,06/04/2025,Customer 162,ISLAMABAD,Electronics,27930,2.0
+2090,2025-10-01,Customer 314,islamabad,Home & Kitchen,3827,3.0
+1110,2025-04-28,Customer 172,Karachi,Electronics,42759,2.0
+1143,2025-01-06,Customer 233,Multan,Clothing,7461,
+1693,16/04/2025,Customer 47,Lahore,Books,1922,1.0
+2005,20/06/2025,Customer 284,Lahore,Electronics,34261,3.0
+1159,2025-04-13,Customer 304,Karachi,Electronics,12795,3.0
+1817,06/02/2025,Customer 180, Karachi ,Clothing,5614,4.0
+1830,2025-06-01,Customer 81,Lahore,Books,1147,1.0
+2213,09/04/2025,Customer 126,Lahore,Electronics,50117,1.0
+1738,2025-11-15,Customer 362,Karachi,Home & Kitchen,23502,2.0
+1215,2025-04-13,Customer 329,Multan,Electronics,24789,3.0
+1574,2025-04-08,Customer 261,Faisalabad,Clothing,5956,
+1598,2025-10-11,Customer 236,Islamabad,Clothing,1409,3.0
+2415,2025-10-10,Customer 177,Faisalabad,Electronics,29742,3.0
+1617,23/06/2025,Customer 319,Karachi,Electronics,12903,2.0
+1331,2025-11-28,Customer 246,Islamabad,Books,Rs. 534,4.0
+2401,12/08/2025,Customer 87,Karachi,Home & Kitchen,"Rs. 2,736",1.0
+2009,23/10/2025,,faisalabad,Books,1618,4.0
+2153,10/01/2025,Customer 141,lahore,Home & Kitchen,1506,4.0
+1429,16/02/2025,Customer 67,Lahore,Clothing,6963,1.0
+1601,24/04/2025,Customer 153,Karachi,Books,"Rs. 2,447",3.0
+1821,18/06/2025,Customer 214,Faisalabad,Clothing,"Rs. 7,885",4.0
+1751,2025-09-05,Customer 350,Multan,Home & Kitchen,"Rs. 16,969",1.0
+2120,2025-03-02,Customer 88,Islamabad,Electronics,40510,2.0
+2328,2025-01-24,Customer 79,Karachi,Home & Kitchen,11298,2.0
+1747,2025-12-18,Customer 271,Islamabad,Electronics,84935,3.0
+1634,2025-12-02,Customer 88,Karachi,Home & Kitchen,21723,5.0
+1038,2025-08-16,Customer 255,Multan,Electronics,64326,1.0
+1448,2025-08-22,Customer 168,Karachi,Books,1212,2.0
+2378,2025-06-15,,karachi,Books,2059,
+2342,2025-07-04,Customer 183,lahore,Clothing,8827,5.0
+2297,14/02/2025,Customer 399,faisalabad,Electronics,30303,5.0
+1517,10/10/2025,Customer 259,Multan,Home & Kitchen,8175,3.0
+1564,2025-05-16,Customer 187,Islamabad,Home & Kitchen,16263,5.0
+2412,2025-03-14,Customer 236, Lahore ,Electronics,68492,2.0
+1273,15/03/2025,Customer 107, Islamabad ,Clothing,3143,2.0
+2367,2025-07-26,Customer 391,Lahore,Clothing,5538,4.0
+1140,2025-03-20,Customer 388,Lahore,Electronics,29583,3.0
+2193,07/04/2025,Customer 314,Lahore,Books,1530,1.0
+1612,2025-06-12,Customer 377,KARACHI,Clothing,8050,4.0
+2473,23/12/2025,Customer 200,Karachi,electronics,84800,1.0
+1432,2025-04-25,Customer 18,Faisalabad,Electronics,69069,3.0
+1885,05/01/2025,Customer 317,LAHORE,Home & Kitchen,19312,1.0
+1806,2025-02-26,Customer 341,Multan,Electronics,"Rs. 10,248",4.0
+2138,2025-05-29,Customer 245,Multan,Clothing,6047,1.0
+1992,2025-01-27,,Islamabad,Clothing,7589,5.0
+1847,2025-09-26,Customer 61,lahore,Home & Kitchen,15846,4.0
+2406,2025-08-04,Customer 173,Karachi,Books,"Rs. 2,294",5.0
+1783,2025-04-18,Customer 316, Faisalabad ,Home & Kitchen,4660,4.0
+2195,2025-05-25,Customer 88,Karachi,Books,565,1.0
+1898,2025-07-22,Customer 377,FAISALABAD,Home & Kitchen,16923,3.0
+2252,2025-02-17,Customer 339,lahore,Clothing,5996,1.0
+2220,2025-04-12,Customer 248,Lahore,Home & Kitchen,11471,
+1129,24/07/2025,Customer 38,Faisalabad,Electronics,32423,
+1009,21/01/2025,Customer 164,Faisalabad,Electronics,41694,1.0
+1312,2025-12-21,Customer 82,Islamabad,Clothing,2446,3.0
+2245,05/10/2025,Customer 252,Islamabad,Home & Kitchen,12626,1.0
+1527,2025-07-03,Customer 341,Multan,Clothing,5046,4.0
+2102,2025-06-11,Customer 34,Islamabad,Home & Kitchen,23096,5.0
+1713,27/07/2025,Customer 375,Lahore,Electronics,78104,5.0
+1207,2025-01-29,Customer 85,Multan,Clothing,5034,1.0
+2469,15/10/2025,Customer 228,Multan,Clothing,6048,1.0
+2410,2025-07-20,Customer 207,Karachi,Clothing,6432,1.0
+2364,2025-07-10,Customer 137,Multan,Home & Kitchen,10174,3.0
+1204,2025-08-29,Customer 22,Lahore,Electronics,81541,3.0
+1055,2025-10-23,Customer 138,lahore,Home & Kitchen,2572,4.0
+1762,2025-01-15,Customer 333,Lahore,Home & Kitchen,15733,2.0
+1489,06/08/2025,Customer 265,Multan,Home & Kitchen,21673,5.0
+1541,27/06/2025,Customer 20,lahore,Clothing,"Rs. 1,561",3.0
+1991,2025-02-17,Customer 215,multan,home & kitchen,"Rs. 7,547",2.0
+1190,2025-04-28,Customer 253,lahore,Clothing,6517,4.0
+1109,07/08/2025,Customer 158,islamabad,Books,305,5.0
+1538,2025-04-22,Customer 309,Multan,Home & Kitchen,6567,4.0
+1522,2025-01-29,Customer 72,Faisalabad,Books,2620,4.0
+1638,2025-02-20,Customer 168,LAHORE,Electronics,59727,5.0
+1551,2025-04-23,Customer 191,Lahore,Clothing,"Rs. 2,955",1.0
+1023,2025-05-05,Customer 150,Multan,Clothing,4400,3.0
+1377,05/04/2025,Customer 194,Multan,Books,2654,1.0
+1989,08/12/2025,Customer 278,KARACHI,Electronics,20688,2.0
+1595,2025-10-17,Customer 147,karachi,Electronics,18033,1.0
+2375,2025-06-06,Customer 56,Islamabad,Electronics,52020,1.0
+1206,2025-06-06,Customer 40,Islamabad,Electronics,"Rs. 11,549",5.0
+1094,2025-02-03,Customer 154,Karachi,Clothing,7813,2.0
+1225,31/12/2025,Customer 128,Faisalabad,Clothing,6728,1.0
+2215,2025-12-22,Customer 288,Multan,Electronics,48741,4.0
+2243,2025-03-25,Customer 17,multan,Clothing,8030,1.0
+1905,14/01/2025,Customer 156,Faisalabad,Clothing,4544,5.0
+2157,11/05/2025,Customer 137, Faisalabad ,Clothing,3952,4.0
+1441,02/10/2025,Customer 192,Faisalabad,Electronics,"Rs. 47,002",5.0
+1589,17/02/2025,Customer 148,Multan,Clothing,7117,1.0
+1915,2025-04-17,Customer 307,Multan,Electronics,70330,5.0
+1880,2025-01-28,Customer 307,Islamabad,Electronics,50547,4.0
+1779,2025-12-27,Customer 179,Multan,Home & Kitchen,21425,5.0
+1093,22/06/2025,Customer 153,Lahore,Clothing,2022,5.0
+1568,2025-07-09,Customer 367,lahore,Electronics,12852,5.0
+2037,31/07/2025,Customer 367,Multan,Electronics,27509,4.0
+1271,2025-03-21,Customer 199,karachi,Home & Kitchen,"Rs. 20,784",
+2284,2025-10-04,Customer 254,Faisalabad,Books,2428,4.0
+2098,2025-06-28,Customer 110,Multan,Home & Kitchen,11878,3.0
+1076,2025-01-02,Customer 198,Multan,Home & Kitchen,"Rs. 3,745",1.0
+2012,2025-06-17,Customer 297,Islamabad,Electronics,28199,2.0
+1655,2025-09-05,Customer 223,Islamabad,Books,1235,3.0
+2175,2025-12-09,Customer 61,Multan,Home & Kitchen,16153,2.0
+1103,2025-08-23,Customer 30, Faisalabad ,Clothing,1015,5.0
+2210,2025-02-18,Customer 351,LAHORE,Clothing,5775,1.0
+1561,07/11/2025,Customer 31,Multan,Clothing,"Rs. 3,472",5.0
+2382,2025-04-27,Customer 351,Lahore,Electronics,41833,4.0
+2377,24/12/2025,Customer 57,Islamabad,Electronics,44807,
+2276,2025-08-18,Customer 332, Karachi ,Clothing,"Rs. 6,506",5.0
+1943,2025-09-15,Customer 15,Multan,Clothing,7718,5.0
+1247,2025-12-14,Customer 53,Islamabad,Home & Kitchen,22417,5.0
+1832,2025-09-10,Customer 50,Islamabad,Home & Kitchen,4308,5.0
+2111,2025-12-11,Customer 94,Islamabad,Electronics,"Rs. 56,822",2.0
+1470,2025-02-28,Customer 95,Karachi,Electronics,84723,1.0
+1809,12/04/2025,Customer 259,Faisalabad,Clothing,8029,1.0
+2409,20/12/2025,Customer 95,Lahore,Home & Kitchen,8431,3.0
+2167,2025-04-11,Customer 67,Islamabad,Home & Kitchen,5396,5.0
+1131,2025-05-11,Customer 122,ISLAMABAD,Books,"Rs. 1,880",1.0
+2287,2025-03-15,Customer 48,Faisalabad,Electronics,56320,1.0
+1025,20/09/2025,Customer 329,Karachi,Clothing,6285,1.0
+1584,2025-03-09,Customer 308,Islamabad,Clothing,6492,4.0
+1392,2025-09-05,Customer 161, Faisalabad ,Home & Kitchen,5259,2.0
+1753,29/10/2025,Customer 32,Lahore,Electronics,64547,1.0
+2219,2025-01-06,Customer 105,Lahore,Clothing,8148,2.0
+2403,2025-09-08,Customer 301,Faisalabad,Clothing,7112,2.0
+2482,2025-05-10,Customer 181,Karachi,Electronics,54767,5.0
+1026,2025-04-04,Customer 29,Karachi,Electronics,"Rs. 39,382",5.0
+1156,2025-11-26,Customer 43,Islamabad,Clothing,"Rs. 1,918",3.0
+2464,2025-06-21,Customer 23,Islamabad,Books,1166,1.0
+1791,2025-04-30,Customer 376,Faisalabad,Electronics,"Rs. 27,902",2.0
+2355,2025-11-04,Customer 129,Karachi,Home & Kitchen,18881,4.0
+1543,2025-11-09,Customer 309,Islamabad,Home & Kitchen,18802,1.0
+2275,2025-08-01,Customer 148,MULTAN,Home & Kitchen,16556,1.0
+2189,08/10/2025,Customer 160,islamabad,Home & Kitchen,19341,5.0
+1703,2025-07-07,Customer 267,lahore,Electronics,73103,1.0
+2149,03/08/2025,,Multan,Books,353,2.0
+1710,2025-02-14,Customer 75,Islamabad,Home & Kitchen,16226,2.0
+1446,2025-07-29,Customer 226,Islamabad,Clothing,"Rs. 7,211",
+1852,2025-12-16,Customer 373,Karachi,Clothing,1904,4.0
+2381,23/12/2025,Customer 144,Islamabad,Clothing,"Rs. 3,554",5.0
+2062,2025-04-04,Customer 11,Karachi,Home & Kitchen,21312,1.0
+1180,2025-03-29,Customer 303,Multan,Books,1965,2.0
+1945,10/11/2025,Customer 394,Karachi,Electronics,73140,5.0
+2383,2025-05-28,Customer 119,Karachi,Clothing,7323,5.0
+2365,27/03/2025,Customer 296,Lahore,Home & Kitchen,17429,3.0
+1011,2025-04-15,Customer 66,Multan,Clothing,"Rs. 1,396",4.0
+1355,2025-09-13,Customer 358,Multan,Clothing,1488,5.0
+1068,2025-03-12,Customer 67,Multan,Clothing,1541,4.0
+2015,2025-08-29,Customer 116,FAISALABAD,Electronics,20510,1.0
+1146,2025-11-16,Customer 319,Islamabad,Home & Kitchen,"Rs. 5,495",3.0
+2113,13/11/2025,Customer 93,Karachi,Clothing,2150,2.0
+1416,2025-12-17,Customer 320,Islamabad,Home & Kitchen,"Rs. 22,209",4.0
+1952,2025-08-31,Customer 310,Multan,Home & Kitchen,18185,2.0
+1507,2025-09-17,Customer 270,Lahore,Clothing,2468,3.0
+1301,30/09/2025,Customer 207,Islamabad,Electronics,"Rs. 23,217",2.0
+1524,2025-10-06,Customer 189,Lahore,Clothing,5782,4.0
+2493,17/11/2025,Customer 240,Faisalabad,Home & Kitchen,14448,1.0
+2156,2025-08-08,Customer 279,Karachi,Electronics,"Rs. 59,762",1.0
+1438,2025-02-17,Customer 66,Lahore,Clothing,8318,1.0
+2191,2025-05-20,Customer 126, Islamabad ,Clothing,"Rs. 5,195",2.0
+1848,2025-09-23,Customer 323,Islamabad,clothing,8718,3.0
+1895,2025-12-07,Customer 399,Lahore,Clothing,2033,2.0
+1139,2025-12-14,Customer 39,Lahore,Home & Kitchen,1718,2.0
+2258,2025-07-08,Customer 264,Multan,Home & Kitchen,8731,2.0
+1196,2025-05-16,Customer 9,KARACHI,Electronics,"Rs. 58,498",2.0
+2351,2025-10-20,Customer 203,islamabad,Home & Kitchen,"Rs. 5,760",1.0
+1450,2025-08-11,,Faisalabad,Electronics,50106,4.0
+1982,2025-05-18,Customer 109,islamabad,Books,1211,1.0
+2225,19/05/2025,Customer 178,karachi,Books,2393,3.0
+1764,2025-04-26,Customer 394,Islamabad,Clothing,7207,2.0
+2035,2025-02-22,Customer 391,Islamabad,Books,2568,2.0
+1175,2025-01-23,Customer 138,Multan,Clothing,5467,4.0
+1223,2025-10-16,Customer 352,Faisalabad,Books,2375,5.0
+1255,2025-11-29,Customer 149,Multan,Electronics,18700,5.0
+2405,06/10/2025,Customer 321,karachi,Clothing,3787,1.0
+1386,2025-01-15,Customer 317,Karachi,Electronics,"Rs. 76,324",3.0
+1981,09/11/2025,Customer 333,Faisalabad,Home & Kitchen,"Rs. 2,560",
+2451,2025-09-21,Customer 266,Faisalabad,Clothing,"Rs. 1,414",3.0
+1800,2025-08-06,Customer 202, Karachi ,Electronics,10694,
+2384,2025-01-16,Customer 47,Faisalabad,Books,2527,2.0
+1035,2025-10-22,Customer 38, Islamabad ,Home & Kitchen,16095,4.0
+1712,2025-03-06,Customer 318,karachi,Clothing,7447,1.0
+1846,2025-01-24,Customer 299,KARACHI,Books,Rs. 344,
+1266,2025-05-05,Customer 203,Lahore,Electronics,"Rs. 23,959",4.0
+1558,2025-10-11,Customer 121,Multan,Home & Kitchen,4151,5.0
+1090,2025-08-22,Customer 287,Islamabad,Home & Kitchen,17526,2.0
+1814,2025-07-30,Customer 58,Lahore,Books,1197,5.0
+2180,2025-09-01,Customer 79,karachi,Clothing,3911,5.0
+1756,2025-07-04,Customer 361,Lahore,clothing,"Rs. 1,216",2.0
+1001,11/12/2025,Customer 248,multan,Clothing,"Rs. 4,398",1.0
+2082,2025-12-03,Customer 161,Faisalabad,Electronics,13574,4.0
+1614,2025-05-19,Customer 128,Islamabad,Books,1515,2.0
+1006,2025-10-11,Customer 287,Karachi,Clothing,"Rs. 6,090",4.0
+1343,2025-03-27,Customer 230,islamabad,Home & Kitchen,16319,500.0
+1930,2025-10-29,Customer 306,Islamabad,Home & Kitchen,11961,3.0
+1102,2025-05-12,Customer 396,Islamabad,Electronics,88717,
+1775,2025-02-06,Customer 387,faisalabad,Books,1329,4.0
+1040,2025-12-27,Customer 290,LAHORE,Clothing,6567,5.0
+1529,05/11/2025,Customer 83,Islamabad,Clothing,8912,4.0
+1666,2025-10-01,Customer 54,Karachi,Clothing,"Rs. 8,355",2.0
+1453,15/06/2025,Customer 24,Multan,Clothing,3589,5.0
+1661,15/07/2025,Customer 385,Faisalabad,Home & Kitchen,"Rs. 14,457",4.0
+1125,19/07/2025,Customer 300,Islamabad,Clothing,7213,4.0
+1178,2025-05-30,Customer 94,Faisalabad,Clothing,2041,4.0
+1137,29/05/2025,Customer 178, Faisalabad ,Electronics,27210,2.0
+1337,18/05/2025,Customer 21,Islamabad,Electronics,48028,3.0
+1119,2025-05-24,Customer 282,Lahore,Electronics,75047,4.0
+2108,2025-02-20,Customer 103,islamabad,Electronics,8267,5.0
+2432,2025-04-09,Customer 29,karachi,Books,480,1.0
+1506,2025-03-20,,Islamabad,Electronics,"Rs. 58,339",5.0
+2291,2025-06-28,Customer 58,Islamabad,Electronics,"Rs. 23,307",4.0
+1618,2025-01-13,Customer 390,Multan,Clothing,8637,3.0
+2019,2025-07-14,Customer 281,Multan,Home & Kitchen,10109,1.0
+2352,2025-10-21,Customer 240,Lahore,Home & Kitchen,15173,1.0
+1193,21/01/2025,Customer 305,Karachi,Books,1100,1.0
+2431,2025-05-31,Customer 48,ISLAMABAD,Clothing,"Rs. 8,992",4.0
+2339,2025-01-29,Customer 390,Faisalabad,Home & Kitchen,10307,
+1939,2025-10-03,Customer 16,Faisalabad,Clothing,2175,2.0
+2072,2025-03-13,Customer 375,karachi,Electronics,62600,5.0
+1136,2025-02-05,Customer 285,lahore,Electronics,"Rs. 65,759",2.0
+1245,27/06/2025,Customer 193,Islamabad,Books,814,3.0
+1461,13/05/2025,Customer 327,Faisalabad,Home & Kitchen,"Rs. 18,353",3.0
+1042,2025-03-20,Customer 69,Karachi,Electronics,89277,1.0
+1724,2025-07-12,,Faisalabad,Home & Kitchen,12414,2.0
+1974,2025-05-16,Customer 214,Islamabad,Electronics,82775,4.0
+1637,17/10/2025,Customer 29,Lahore,Clothing,926,2.0
+1359,2025-11-03,Customer 158,Multan,Home & Kitchen,11255,
+1916,2025-05-25,Customer 55,Islamabad,Clothing,"Rs. 6,879",2.0
+1298,2025-07-09,Customer 244,islamabad,Home & Kitchen,17855,2.0
+1904,2025-08-15,Customer 8,Lahore,Books,2244,5.0
+2324,2025-04-09,Customer 12,karachi,Clothing,4062,5.0
+1759,2025-07-19,Customer 36,Islamabad,Home & Kitchen,14668,1.0
+1518,2025-07-31,Customer 176,Faisalabad,Electronics,8867,4.0
+1559,2025-07-14,Customer 374,multan,Home & Kitchen,24765,1.0
+2123,2025-11-06,Customer 292, Lahore ,Books,1282,5.0
+1619,2025-05-05,Customer 331,Islamabad,Clothing,6359,3.0
+1466,2025-11-13,Customer 144,Karachi,Home & Kitchen,"Rs. 3,000",2.0
+1411,2025-05-18,Customer 274,Lahore,Home & Kitchen,"Rs. 15,509",5.0
+1973,05/12/2025,Customer 183,islamabad,Home & Kitchen,9051,5.0
+1960,2025-03-08,Customer 333,Lahore,Clothing,5765,4.0
+1092,2025-09-28,,LAHORE,Clothing,3558,5.0
+2083,2025-04-13,Customer 286,Islamabad,Clothing,1757,3.0
+1039,2025-05-05,Customer 156,Islamabad,Electronics,84564,1.0
+1679,2025-02-26,Customer 48,Faisalabad,Electronics,70808,1.0
+1080,2025-02-26,Customer 44,Multan,Clothing,1618,2.0
+2343,2025-07-11,Customer 76,Islamabad,Home & Kitchen,8192,
+1687,2025-04-01,Customer 35,Lahore,Clothing,8961,5.0
+1492,2025-05-19,Customer 73,Lahore,Electronics,10559,1.0
+2411,2025-06-10,Customer 2,Islamabad,Home & Kitchen,"Rs. 9,393",3.0
+1528,2025-02-18,Customer 357, Faisalabad ,Clothing,5672,1.0
+1950,2025-07-23,Customer 100,KARACHI,Home & Kitchen,14434,1.0
+1760,2025-11-30,Customer 317,Faisalabad,Electronics,20528,1.0
+2474,2025-07-11,Customer 278,Islamabad,Books,1182,4.0
+1978,2025-12-12,Customer 43,Multan,Electronics,76416,3.0
+2206,2025-05-03,Customer 306,Lahore,Clothing,"Rs. 7,208",2.0
+1331,2025-11-28,Customer 246,Islamabad,Books,Rs. 534,4.0
+1694,2025-11-21,Customer 385,lahore,Clothing,4098,2.0
+2081,08/10/2025,Customer 331,karachi,Electronics,"Rs. 66,646",1.0
+1421,31/07/2025,Customer 361,Faisalabad,Electronics,"Rs. 55,508",2.0
+2136,2025-08-14,Customer 32,Islamabad,Clothing,"Rs. 6,646",5.0
+2398,2025-08-25,Customer 47,Islamabad,Clothing,1158,2.0
+2374,2025-10-24,Customer 159,Islamabad,Electronics,11400,2.0
+2481,18/11/2025,Customer 110,Faisalabad,Clothing,"Rs. 3,226",5.0
+1591,2025-05-28,,Islamabad,Clothing,"Rs. 2,179",3.0
+2344,2025-01-28,Customer 114, Islamabad ,Books,2534,2.0
+1458,2025-10-28,Customer 222,Lahore,Electronics,74141,2.0
+1767,2025-12-26,Customer 266,Karachi,Home & Kitchen,6156,4.0
+1112,2025-02-24,Customer 5,Karachi,Home & Kitchen,16450,3.0
+1963,2025-08-21,Customer 399,LAHORE,Home & Kitchen,15711,2.0
+1955,2025-04-02,Customer 366,lahore,Electronics,87437,3.0
+2145,11/08/2025,Customer 111,FAISALABAD,Clothing,801,3.0
+1920,2025-05-19,Customer 151,Lahore,Clothing,5152,1.0
+2132,2025-10-17,Customer 125,MULTAN,Clothing,5343,5.0
+2014,2025-05-17,Customer 339,Karachi,Clothing,6455,3.0
+1103,2025-08-23,Customer 30, Faisalabad ,Clothing,1015,5.0
+1455,2025-01-19,Customer 93,Multan,Books,1958,5.0
+2262,2025-07-20,Customer 231,FAISALABAD,Home & Kitchen,2706,1.0
+2064,2025-01-25,Customer 272,Faisalabad,Clothing,8491,3.0
+1664,2025-06-12,Customer 308,FAISALABAD,Clothing,5420,4.0
+2039,2025-05-13,Customer 56,Lahore,Clothing,1782,4.0
+1902,2025-06-20,Customer 252, Multan ,Home & Kitchen,18195,5.0
+1986,2025-11-19,Customer 394,Islamabad,Clothing,"Rs. 2,550",1.0
+2172,2025-10-31,Customer 63,Karachi,Home & Kitchen,7626,4.0
+1757,11/06/2025,Customer 393,karachi,Home & Kitchen,18737,4.0
+2334,2025-09-27,Customer 247,Islamabad,Books,1485,5.0
+1054,2025-06-20,Customer 156,Multan,Clothing,1392,2.0
+2465,01/07/2025,Customer 303,Karachi,Electronics,83983,2.0
+1970,2025-05-09,Customer 308, Lahore ,Clothing,3850,2.0
+1115,2025-05-27,Customer 212,Lahore,Clothing,2929,1.0
+1069,20/12/2025,Customer 373, Multan ,Clothing,7628,4.0
+1954,2025-09-05,Customer 86,Multan,Books,2574,5.0
+1547,2025-03-08,Customer 322,KARACHI,Home & Kitchen,22042,5.0
+1718,2025-03-09,Customer 133,Multan,Electronics,13479,3.0
+2444,2025-10-26,Customer 182,LAHORE,Books,2710,5.0
+1727,2025-10-28,Customer 284,Lahore,Clothing,4701,2.0
+2238,2025-10-19,Customer 155,Multan,Electronics,58091,3.0
+1650,2025-12-03,Customer 145,Karachi,Electronics,89765,4.0
+1272,2025-06-12,Customer 292,Faisalabad,Clothing,8887,2.0
+2423,2025-07-31,Customer 217,faisalabad,Home & Kitchen,23426,5.0
+1787,2025-12-22,Customer 393,Islamabad,Clothing,6710,2.0
+1253,12/03/2025,Customer 342,multan,Home & Kitchen,21360,4.0
+1216,2025-09-07,Customer 174,Islamabad,Clothing,"Rs. 7,962",2.0
+1785,13/09/2025,Customer 287,Islamabad,Electronics,51626,4.0
+2228,2025-05-28,Customer 73,Lahore,Clothing,3921,1.0
+1135,2025-10-29,Customer 245,Lahore,Electronics,54612,3.0
+1976,2025-08-01,Customer 216,MULTAN,Clothing,"Rs. 4,174",4.0
+2162,2025-12-14,Customer 101,karachi,Clothing,1578,5.0
+2066,2025-06-04,Customer 237,Multan,Books,"Rs. 1,861",3.0
+2041,20/05/2025,Customer 211,KARACHI,Electronics,"Rs. 35,526",1.0
+1659,2025-03-07,Customer 125,Karachi,Home & Kitchen,8790,1.0
+1128,2025-02-25,Customer 91,Islamabad,Electronics,27361,5.0
+2261,28/07/2025,Customer 329,faisalabad,Electronics,"Rs. 70,104",1.0
+2402,2025-07-28,Customer 138,Karachi,Home & Kitchen,17424,3.0
+2151,2025-05-01,Customer 334,Lahore,electronics,"Rs. 58,640",3.0
+1238,2025-06-02,Customer 41,Islamabad,Clothing,8845,4.0
+2393,27/03/2025,Customer 187,Multan,Home & Kitchen,4581,3.0
+2125,18/02/2025,Customer 225,Multan,Home & Kitchen,10801,5.0
+1460,2025-10-21,Customer 225,karachi,Books,2099,1.0
+2164,2025-11-20,Customer 27,Lahore,Clothing,2643,1.0
+1056,2025-12-01,Customer 206,Multan,Books,Rs. 526,4.0
+1770,2025-03-28,Customer 151,Islamabad,Electronics,60689,4.0
+1075,2025-06-28,Customer 355,Islamabad,Home & Kitchen,20740,2.0
+2433,08/10/2025,Customer 362,Karachi,Clothing,4320,
+1106,2025-01-22,Customer 218,Faisalabad,Clothing,"Rs. 6,823",3.0
+1164,2025-12-05,Customer 175,Karachi,Clothing,8854,5.0
+2133,05/07/2025,Customer 114,Faisalabad,Electronics,14510,
+1998,2025-06-30,Customer 346,Multan,Books,448,2.0
+1996,2025-04-25,Customer 8,Islamabad,Clothing,"Rs. 1,599",1.0
+2095,2025-11-26,Customer 254,Lahore,Home & Kitchen,17336,3.0
+1640,2025-10-05,Customer 39,islamabad,Clothing,3378,4.0
+2308,2025-04-12,Customer 133,Lahore,Books,1393,5.0
+2208,2025-01-29,Customer 336, Faisalabad ,Books,1094,5.0
+1519,2025-11-16,Customer 364,Lahore,Clothing,2206,1.0
+2289,04/03/2025,Customer 353,Multan,Clothing,6776,2.0
+1592,2025-12-30,Customer 216,Islamabad,Home & Kitchen,6100,4.0
+2234,2025-03-31,Customer 324,faisalabad,Clothing,1210,1.0
+1231,2025-07-30,,Lahore,Clothing,"Rs. 2,076",3.0
+1771,2025-11-30,Customer 17,Karachi,Electronics,"Rs. 57,728",5.0
+1413,28/03/2025,Customer 350,Multan,Books,2769,
+2457,14/09/2025,Customer 365,MULTAN,Electronics,82357,5.0
+1556,2025-09-23,Customer 193,Faisalabad,Electronics,"Rs. 9,688",2.0
+1544,2025-03-10,Customer 324,Karachi,Books,2217,4.0
+1972,2025-06-13,Customer 51,Faisalabad,Electronics,46470,3.0
+1537,04/11/2025,Customer 114,Multan,Clothing,8976,1.0
+2060,2025-04-22,Customer 163,Karachi,Books,1367,1.0
+1949,30/06/2025,Customer 71,Multan,Electronics,10679,1.0
+2323,2025-08-09,Customer 18,Lahore,Clothing,5413,4.0
+2214,2025-04-21,Customer 79,Multan,Clothing,2469,5.0
+1625,20/12/2025,Customer 152,ISLAMABAD,Home & Kitchen,3618,4.0
+1407,2025-03-28,Customer 200,Karachi,Home & Kitchen,23867,1.0
+2449,21/05/2025,Customer 202,Karachi,electronics,17122,3.0
+1645,04/05/2025,,Lahore,Clothing,4300,1.0
+1864,2025-01-31,Customer 365,Karachi,Home & Kitchen,13840,5.0
+2337,15/08/2025,Customer 62,Lahore,Books,569,1.0
+2340,2025-07-28,Customer 251,MULTAN,Home & Kitchen,13269,1.0
+1447,2025-05-21,Customer 58,Multan,Clothing,3356,2.0
+1665,05/12/2025,,Multan,Home & Kitchen,18970,3.0
+2068,2025-10-09,Customer 109,Karachi,Clothing,1635,4.0
+2281,03/12/2025,Customer 326,Multan,Home & Kitchen,"Rs. 22,820",3.0
+1772,2025-06-19,Customer 293,Faisalabad,Electronics,9582,3.0
+1480,2025-12-11,Customer 304,Islamabad,Books,1431,1.0
+2127,2025-03-01,Customer 58,Karachi,Clothing,2375,4.0
+1580,2025-11-24,Customer 287,Multan,Clothing,2800,3.0
+2356,2025-08-06,Customer 165,Lahore,Clothing,"Rs. 4,612",2.0
+1262,2025-12-13,Customer 90,lahore,Electronics,64020,4.0
+1295,2025-04-01,Customer 186,Lahore,Clothing,8080,2.0
+1722,2025-04-08,,Lahore,Home & Kitchen,23815,5.0
+1054,2025-06-20,Customer 156,Multan,Clothing,1392,2.0
+2222,2025-11-24,Customer 249,Lahore,Books,921,1.0
+2453,09/08/2025,Customer 154,Faisalabad,Electronics,63607,4.0
+2010,2025-10-08,Customer 164,Islamabad,Electronics,24254,4.0
+2497,26/06/2025,Customer 319, Karachi ,Books,927,1.0
+1160,2025-02-23,Customer 66,Karachi,Electronics,51706,3.0
+2404,2025-10-02,,Faisalabad,Home & Kitchen,3823,4.0
+1651,2025-04-04,Customer 198,FAISALABAD,Clothing,"Rs. 2,705",2.0
+1610,2025-09-21,Customer 196,Lahore,Electronics,87436,2.0
+2278,2025-06-15,Customer 385,Lahore,Electronics,25792,3.0
+1334,2025-08-06,Customer 352,lahore,Home & Kitchen,8224,5.0
+1695,2025-04-03,Customer 89,Islamabad,Electronics,49141,4.0
+1910,2025-08-23,Customer 145,faisalabad,Electronics,68791,2.0
+1280,2025-11-24,Customer 163,karachi,Clothing,8975,5.0
+2143,2025-09-03,Customer 337,Multan,Clothing,1228,5.0
+1699,2025-01-23,Customer 240,Islamabad,books,2134,5.0
+2500,2025-03-01,Customer 166,Multan,Home & Kitchen,24041,5.0
+1869,14/01/2025,Customer 368,Faisalabad,Clothing,2368,5.0
+1630,2025-05-20,Customer 353, Islamabad ,Home & Kitchen,11388,5.0
+1534,2025-11-27,Customer 344,KARACHI,Clothing,4441,5.0
+2309,11/11/2025,Customer 100,Islamabad,Electronics,39943,1.0
+1737,08/03/2025,Customer 87,Multan,Books,1312,2.0
+1015,2025-07-02,Customer 353,Karachi,Clothing,1287,4.0
+1683,2025-05-23,Customer 125,Karachi,Home & Kitchen,22977,4.0
+1182,2025-01-14,Customer 300,Karachi,Clothing,1341,5.0
+1393,02/02/2025,Customer 133,Karachi,Home & Kitchen,8055,3.0
+1423,2025-11-04,Customer 161,Islamabad,Electronics,80295,
+2395,2025-07-28,Customer 117, Lahore ,Clothing,8759,
+1463,2025-01-31,Customer 349,Karachi,Home & Kitchen,8220,2.0
+2311,2025-01-20,Customer 315,Karachi,Electronics,"Rs. 41,269",1.0
+2029,06/08/2025,Customer 118,Karachi,Electronics,39873,2.0
+2268,2025-04-11,Customer 302,Multan,Books,2176,2.0
+1802,2025-05-01,Customer 345,islamabad,clothing,2989,4.0
+1775,2025-02-06,Customer 387,faisalabad,Books,1329,4.0
+2070,2025-09-16,Customer 6,Multan,Clothing,7006,3.0
+2227,2025-03-09,Customer 205,Islamabad,Home & Kitchen,17299,5.0
+1909,27/08/2025,Customer 395,Lahore,Clothing,1941,2.0
+1620,2025-11-05,Customer 171,Karachi,Clothing,2675,5.0
+2201,22/09/2025,Customer 352,Multan,Clothing,"Rs. 1,079",3.0
+2131,2025-10-06,Customer 269,Multan,Electronics,"Rs. 31,604",3.0
+1237,06/11/2025,Customer 187,Multan,Clothing,8951,2.0
+1858,2025-09-20,Customer 307,Karachi,Clothing,7491,4.0
+1874,2025-06-15,Customer 277,karachi,Home & Kitchen,9538,1.0
+1467,2025-06-20,Customer 145,Islamabad,Books,1122,2.0
+2418,2025-03-02,Customer 380,MULTAN,Home & Kitchen,24911,2.0
+1754,2025-03-17,Customer 148,Faisalabad,Electronics,80660,2.0
+2170,2025-01-12,Customer 242,Faisalabad,Home & Kitchen,24985,3.0
+1942,2025-01-13,Customer 141,Multan,Clothing,6478,4.0
+1883,2025-04-29,Customer 247,faisalabad,Home & Kitchen,11634,3.0
+1292,2025-12-03,Customer 350,Lahore,Electronics,30838,1.0
+1234,2025-10-23,Customer 351,Lahore,Electronics,19168,1.0
+1742,2025-02-19,Customer 207,KARACHI,Clothing,8739,3.0
+2435,2025-09-12,Customer 254,Karachi,Books,1227,4.0
+1410,2025-07-29,Customer 97,Karachi,Clothing,7782,1.0
+2463,2025-06-29,Customer 224, Karachi ,Books,1906,3.0
+1851,2025-08-28,Customer 198, Lahore ,Home & Kitchen,"Rs. 12,344",2.0
+2296,2025-05-22,Customer 145,Karachi,Electronics,"Rs. 52,803",4.0
+2199,2025-08-07,Customer 47,Islamabad,Clothing,5693,4.0
+1320,2025-01-19,Customer 147,Multan,Home & Kitchen,22625,1.0
+1743,2025-05-04,Customer 81,Karachi,Clothing,4013,1.0
+2236,2025-02-22,Customer 325,KARACHI,electronics,"Rs. 25,841",4.0
+2272,2025-08-10,Customer 72,Multan,Home & Kitchen,2849,3.0
+2054,2025-03-16,Customer 106,karachi,Clothing,2292,3.0
+2159,2025-12-12,Customer 354,Multan,Books,792,3.0
+1050,2025-01-14,Customer 381,Islamabad,Home & Kitchen,19082,5.0
+1786,2025-09-06,Customer 355,Lahore,Books,Rs. 306,2.0
+1060,2025-07-07,Customer 188,Karachi,Books,1951,5.0
+2241,17/10/2025,Customer 225,Karachi,Electronics,"Rs. 69,056",5.0
+1293,05/02/2025,Customer 73,Faisalabad,Electronics,37242,3.0
+1462,2025-04-30,Customer 5,Islamabad,Electronics,67181,
+2346,2025-02-15,Customer 164,Karachi,Clothing,"Rs. 8,195",2.0
+1535,2025-09-25,Customer 306,Faisalabad,Home & Kitchen,16098,5.0
+1629,08/10/2025,Customer 159,Lahore,Books,820,4.0
+1929,27/02/2025,Customer 297,Karachi,Electronics,31167,
+2280,2025-11-11,,Karachi,Clothing,8309,4.0
+1951,2025-10-31,Customer 307,Islamabad,Electronics,"Rs. 33,721",5.0
+1526,2025-02-17,,Lahore,Clothing,"Rs. 7,498",
+2354,2025-01-25,Customer 205,Lahore,Clothing,5730,5.0
+1402,2025-10-24,Customer 344,Karachi,Clothing,2580,2.0
+2028,2025-09-25,Customer 55,ISLAMABAD,Clothing,5960,
+1372,2025-01-18,Customer 108,Multan,Electronics,19317,4.0
+1400,2025-07-16,Customer 196,Karachi,Clothing,7407,2.0
+2465,01/07/2025,Customer 303,Karachi,Electronics,83983,2.0
+2231,2025-02-03,Customer 63,Multan,Clothing,"Rs. 4,183",5.0
+2036,2025-09-07,Customer 67,karachi,Clothing,"Rs. 8,265",4.0
+2298,2025-01-10,Customer 33,Lahore,Clothing,1222,1.0
+1038,2025-08-16,Customer 255,Multan,Electronics,64326,1.0
+1590,2025-09-21,Customer 99,Multan,Home & Kitchen,1549,2.0
+1674,2025-10-08,Customer 258,Lahore,Home & Kitchen,21722,5.0
+2107,2025-10-28,Customer 49,Islamabad,Clothing,4605,2.0
+1107,2025-08-29,Customer 397,Faisalabad,Home & Kitchen,11371,
+1323,2025-04-20,Customer 26,Karachi,Clothing,5741,4.0
+1352,2025-05-31,Customer 90,karachi,Home & Kitchen,6700,1.0
+1357,23/11/2025,Customer 320,Islamabad,Electronics,63814,1.0
+1836,2025-05-03,Customer 105,Multan,Electronics,"Rs. 77,281",1.0
+1716,2025-06-26,Customer 296,LAHORE,Clothing,"Rs. 8,620",4.0
+1252,2025-03-24,Customer 394,Islamabad,Books,651,2.0
+2251,2025-06-04,Customer 217,Karachi,Electronics,"Rs. 47,068",1.0
+2106,2025-02-19,Customer 168,LAHORE,Home & Kitchen,"Rs. 19,810",4.0
+1391,2025-02-11,Customer 82,FAISALABAD,Clothing,"Rs. 1,708",5.0
+1795,2025-10-13,Customer 190,Karachi,Clothing,6550,4.0
+1057,28/10/2025,Customer 260,Karachi,Books,1743,5.0
+1669,15/06/2025,Customer 113,Islamabad,Electronics,46187,3.0
+1682,2025-04-25,Customer 328,Lahore,Electronics,48340,2.0
+1804,2025-12-08,Customer 73,Karachi,Clothing,8688,2.0
+2437,30/05/2025,Customer 13,Faisalabad,Books,779,3.0
+1347,2025-02-02,Customer 396,Karachi,Electronics,14403,1.0
+1152,2025-11-05,Customer 252,Islamabad,Clothing,5938,2.0
+2315,2025-05-20,Customer 152,faisalabad,Home & Kitchen,4726,4.0
+1828,2025-06-08,Customer 352,Karachi,Clothing,8028,2.0
+1525,26/11/2025,Customer 112,Lahore,Home & Kitchen,22218,4.0
+1022,2025-04-21,Customer 238,Lahore,Books,2363,2.0
+1406,2025-08-11,Customer 274,multan,Clothing,"Rs. 5,461",5.0
+1258,2025-03-07,,Lahore,Electronics,78548,3.0
+1701,29/09/2025,Customer 328,Multan,Clothing,"Rs. 2,336",1.0
+1389,09/02/2025,Customer 252,Faisalabad,Home & Kitchen,17009,4.0
+1186,2025-06-20,Customer 194,Faisalabad,Electronics,"Rs. 66,672",4.0
+1044,2025-02-28,Customer 122,Faisalabad,Home & Kitchen,2050,2.0
+1474,2025-08-26,Customer 384,Lahore,Books,2788,2.0
+1853,06/10/2025,Customer 197,Faisalabad,Electronics,52301,1.0
+2141,21/06/2025,Customer 54,Faisalabad,Clothing,"Rs. 7,760",5.0
+1341,03/10/2025,Customer 165, Faisalabad ,Clothing,"Rs. 5,526",4.0
+2116,2025-01-10,,Faisalabad,Clothing,"Rs. 1,467",2.0
+2221,04/06/2025,Customer 237,Lahore,Home & Kitchen,"Rs. 22,706",4.0
+2042,2025-05-18,Customer 395,Karachi,Clothing,6054,5.0
+2479,2025-09-12,Customer 309,Faisalabad,Home & Kitchen,4686,5.0
+1961,06/05/2025,Customer 286,Islamabad,Clothing,"Rs. 8,586",3.0
+2148,2025-11-23,Customer 390,Islamabad,Electronics,62176,1.0
+1316,2025-05-26,Customer 298,islamabad,Clothing,"Rs. 8,651",5.0
+1330,2025-08-09,Customer 110,Lahore,Books,2598,4.0
+1513,06/08/2025,Customer 384,Faisalabad,Electronics,28440,2.0
+2280,2025-11-11,,Karachi,Clothing,8309,4.0
+1346,2025-08-20,Customer 87,Multan,Clothing,"Rs. 3,927",2.0
+1833,28/03/2025,Customer 125,LAHORE,Home & Kitchen,18385,2.0
+1684,2025-04-24,Customer 83,Islamabad,Books,586,5.0
+2003,2025-04-12,Customer 127,Karachi,Books,2934,1.0
+2492,2025-04-24,Customer 146,Lahore,Electronics,8841,2.0
+1773,09/11/2025,Customer 199,Faisalabad,Books,850,2.0
+1067,2025-02-05,Customer 191,Faisalabad,Clothing,7153,4.0
+2288,2025-09-28,Customer 31,lahore,Electronics,45396,2.0
+1933,18/05/2025,Customer 350,Faisalabad,Home & Kitchen,3310,2.0
+2486,2025-10-02,Customer 34,karachi,Books,"Rs. 2,202",3.0
+2386,2025-05-24,Customer 201,Lahore,Home & Kitchen,"Rs. 1,659",4.0
+1644,2025-02-24,Customer 291,Multan,Home & Kitchen,21647,5.0
+2359,2025-12-14,Customer 29,Multan,Home & Kitchen,13986,1.0
+1809,12/04/2025,Customer 259,Faisalabad,Clothing,8029,1.0
+1646,2025-09-18,Customer 124,Islamabad,Electronics,"Rs. 70,697",3.0
+1418,2025-11-08,,Multan,Home & Kitchen,20482,2.0
+2312,2025-11-10,Customer 103,Faisalabad,Home & Kitchen,19538,4.0
+2121,16/12/2025,Customer 167,Karachi,Home & Kitchen,"Rs. 16,417",1.0
+1542,2025-08-15,,Lahore,Clothing,2951,5.0
+2394,2025-12-15,Customer 397,Karachi,Clothing,4092,2.0
+1314,2025-05-02,Customer 155,Multan,Home & Kitchen,15475,5.0
+1307,2025-04-24,Customer 251,multan,Clothing,8854,1.0
+1941,24/11/2025,Customer 104,Faisalabad,Electronics,"Rs. 39,816",2.0
+1130,2025-06-10,Customer 221,Lahore,Books,2824,3.0
+1396,2025-04-24,Customer 322,Islamabad,Clothing,"Rs. 6,539",1.0
+2407,2025-01-27,Customer 59,Islamabad,Books,2640,1.0
+1327,2025-08-05,Customer 60,Multan,Clothing,8005,1.0
+1192,2025-10-02,Customer 364,Faisalabad,Clothing,7195,5.0
+1723,2025-04-06,Customer 249,Multan,Clothing,8814,5.0
+2154,2025-08-31,Customer 275,Multan,Home & Kitchen,11984,3.0
+2065,22/08/2025,Customer 231,Islamabad,Clothing,1732,1.0
+1994,2025-11-13,Customer 162,Lahore,Books,2930,5.0
+1921,04/06/2025,Customer 55,Multan,Clothing,"Rs. 6,655",2.0
+1496,2025-08-30,Customer 235,karachi,Home & Kitchen,"Rs. 8,184",2.0
+2033,31/03/2025,Customer 125,Islamabad,Clothing,3417,3.0
+1868,2025-07-23,Customer 195, Islamabad ,Clothing,8002,5.0
+1385,31/03/2025,Customer 116,Lahore,Books,2364,4.0
+2126,2025-06-17,Customer 107,faisalabad,Books,"Rs. 1,031",3.0
+1653,08/06/2025,Customer 272,Karachi,Home & Kitchen,23847,3.0
+2263,2025-02-25,Customer 224,Islamabad,Home & Kitchen,3909,4.0
+1398,2025-12-09,Customer 321,Karachi,Clothing,7339,5.0
+1947,2025-04-15,Customer 82,Lahore,Clothing,8779,4.0
+2139,2025-10-28,Customer 93,Lahore,Home & Kitchen,14642,1.0
+1336,2025-08-29,Customer 129,Islamabad,Clothing,"Rs. 2,770",1.0
+1725,12/10/2025,Customer 78,Multan,Clothing,6797,4.0
+1533,27/09/2025,Customer 238,Lahore,Clothing,1098,1.0
+1763,2025-10-06,Customer 293,Faisalabad,Books,2038,2.0
+1162,2025-03-12,Customer 196,Multan,Home & Kitchen,5595,4.0
+2271,2025-10-27,Customer 22,Faisalabad,Home & Kitchen,"Rs. 2,152",3.0
+2104,2025-08-22,Customer 129,Lahore,Clothing,8731,1.0
+1937,18/12/2025,Customer 65,lahore,Home & Kitchen,15564,4.0
+2040,2025-08-23,Customer 85,Islamabad,Books,2568,1.0
+2074,2025-02-19,Customer 50,Islamabad,Home & Kitchen,8333,5.0
+2295,2025-02-22,,Multan,Clothing,6043,
+1021,26/10/2025,Customer 328,Faisalabad,Books,"Rs. 1,320",3.0
+1570,2025-10-04,Customer 139,Karachi,Clothing,8111,4.0
+1654,2025-02-03,Customer 337,Islamabad,Home & Kitchen,5696,3.0
+1697,29/08/2025,Customer 362,Islamabad,Electronics,13714,2.0
+1482,2025-05-19,Customer 269,MULTAN,Clothing,3716,1.0
+1034,2025-12-30,Customer 151,Islamabad,Books,1208,3.0
+2050,2025-07-11,Customer 380,Lahore,electronics,48305,5.0
+1048,2025-01-17,Customer 48,Karachi,Clothing,6908,2.0
+1030,2025-07-04,Customer 97,Islamabad,Electronics,77722,3.0
+2006,2025-10-30,Customer 387,Karachi,Electronics,"Rs. 63,774",3.0
+2129,09/01/2025,Customer 214,Karachi,Clothing,1774,2.0
+2161,07/02/2025,Customer 353,Karachi,Home & Kitchen,"Rs. 7,023",5.0
+2302,2025-09-18,Customer 120,Karachi,Home & Kitchen,10319,1.0
+1511,2025-11-08,Customer 141, Lahore ,Home & Kitchen,"Rs. 19,948",2.0
+1531,2025-08-22,Customer 233,Islamabad,Electronics,"Rs. 35,546",4.0
+1923,2025-01-27,Customer 340,Karachi,Electronics,65134,5.0
+1502,2025-05-16,Customer 378,Multan,Electronics,58384,2.0
+1433,30/08/2025,Customer 161,islamabad,Clothing,3892,3.0
+1254,2025-03-14,Customer 319,Lahore,Clothing,961,2.0
+2487,2025-10-25,Customer 372,Karachi,Electronics,61761,4.0
+2495,2025-04-02,Customer 345,lahore,Home & Kitchen,4263,3.0
+2240,2025-09-08,Customer 109,Multan,Books,838,1.0
+1780,2025-10-05,Customer 16,Multan,Electronics,85623,
+1367,2025-11-21,Customer 169,Faisalabad,Electronics,21832,3.0
+2077,17/10/2025,Customer 44,Lahore,Home & Kitchen,4357,5.0
+2079,2025-05-18,Customer 109,Lahore,Clothing,7962,5.0
+1681,10/02/2025,Customer 289, Karachi ,Books,"Rs. 2,570",2.0
+2229,11/05/2025,Customer 23,Karachi,Clothing,8740,1.0
+1813,20/05/2025,Customer 350,Islamabad,Home & Kitchen,2163,2.0
+1736,2025-10-16,Customer 285,Lahore,Electronics,"Rs. 49,678",4.0
+2049,11/03/2025,Customer 99,Islamabad,Home & Kitchen,16245,5.0
+1299,2025-07-17,Customer 282,Islamabad,Home & Kitchen,24984,5.0
+1557,26/01/2025,Customer 132,Islamabad,Electronics,12391,4.0
+1576,2025-07-15,Customer 80,Islamabad,Books,"Rs. 1,459",2.0
+1019,2025-02-13,Customer 392,islamabad,Home & Kitchen,22311,2.0
+1573,13/04/2025,Customer 230,KARACHI,Electronics,10454,4.0
+1226,2025-02-25,Customer 1,karachi,Books,Rs. 997,5.0
+1600,2025-05-25,Customer 123,Faisalabad,Home & Kitchen,7295,2.0
+1420,2025-01-19,Customer 329,Karachi,Clothing,3915,5.0
+2286,2025-08-21,Customer 331,Lahore,Clothing,"Rs. 1,414",5.0
+1219,2025-11-26,Customer 344,Islamabad,Clothing,4472,2.0
+1308,2025-09-19,Customer 103,Islamabad,Electronics,84803,1.0
+1157,17/12/2025,Customer 242,LAHORE,Electronics,64958,1.0
+1172,2025-08-23,Customer 390,multan,Clothing,5158,5.0
+2217,22/07/2025,Customer 86,Islamabad,Clothing,4037,4.0
+1706,2025-01-13,Customer 15,Faisalabad,Clothing,"Rs. 4,546",4.0
+1287,2025-12-12,Customer 129,LAHORE,Electronics,31140,5.0
+2091,2025-01-20,Customer 220,Faisalabad,Books,Rs. 935,5.0
+1454,2025-08-30,Customer 289,Multan,books,1938,3.0
+2491,2025-04-06,Customer 184,Karachi,Clothing,"Rs. 2,381",1.0
+1072,2025-03-15,Customer 36,Faisalabad,Electronics,35939,5.0
+1083,2025-12-19,Customer 282,Faisalabad,Clothing,5194,5.0
+2331,2025-06-15,Customer 148,Multan,Electronics,"Rs. 77,097",2.0
+2477,24/06/2025,Customer 277,karachi,Electronics,44613,3.0
+1016,2025-10-27,Customer 161,Multan,Home & Kitchen,"Rs. 13,963",2.0
+1536,2025-04-09,Customer 154,Karachi,Home & Kitchen,"Rs. 17,258",3.0
+2182,2025-09-05,Customer 36,Multan,Electronics,71014,1.0
+1919,2025-12-03,Customer 7,lahore,Books,1233,4.0
+1452,2025-02-05,Customer 354,Islamabad,Home & Kitchen,6076,5.0
+2247,2025-10-03,Customer 68,Islamabad,Electronics,22913,5.0
+1405,20/03/2025,Customer 107,Faisalabad,Clothing,1658,1.0
+2422,2025-10-26,Customer 378,Karachi,Books,842,5.0
+2380,2025-12-20,Customer 389,Karachi,Home & Kitchen,14568,5.0
+1740,2025-03-07,Customer 298,Faisalabad,Home & Kitchen,6656,1.0
+1365,28/09/2025,Customer 1,KARACHI,Home & Kitchen,8393,2.0
+1105,09/02/2025,Customer 206,ISLAMABAD,Books,2571,5.0
+2428,2025-09-25,Customer 264,Karachi,Home & Kitchen,22540,4.0
+2269,01/10/2025,Customer 64,Lahore,Clothing,5784,2.0
+1662,2025-07-29,Customer 291,Lahore,Home & Kitchen,12294,1.0
+1242,2025-01-06,Customer 215,Multan,Electronics,13730,5.0
+1431,2025-04-21,Customer 181,Faisalabad,Clothing,"Rs. 2,042",1.0
+1815,2025-06-10,Customer 343,Multan,home & kitchen,18258,1.0
+1631,2025-01-12,Customer 163,karachi,Home & Kitchen,"Rs. 17,710",4.0
+1097,23/09/2025,Customer 226,Faisalabad,Clothing,8765,4.0
+1468,2025-11-22,Customer 72,Lahore,Home & Kitchen,22179,5.0
+1085,09/03/2025,Customer 13,Lahore,Electronics,58145,5.0
+1702,2025-03-24,Customer 302,Lahore,Electronics,63145,4.0
+1010,2025-04-20,Customer 369,islamabad,Clothing,3166,5.0
+1605,16/11/2025,Customer 81,Lahore,Electronics,82224,3.0
+1879,2025-10-05,Customer 213,Lahore,Clothing,5657,1.0
+1774,2025-11-18,Customer 387,Faisalabad,Home & Kitchen,7287,2.0
+2163,2025-01-17,Customer 14,Karachi,Clothing,3914,2.0
+1277,13/12/2025,Customer 167,Faisalabad,Home & Kitchen,10773,4.0
+1089,16/09/2025,Customer 22,Islamabad,Clothing,1544,5.0
+1091,2025-01-16,Customer 334,multan,Electronics,"Rs. 42,065",2.0
+1766,2025-08-07,Customer 395,islamabad,Clothing,"Rs. 4,734",4.0
+1281,08/10/2025,Customer 178,Lahore,Clothing,"Rs. 2,371",2.0
+2008,2025-06-22,Customer 365,Multan,Electronics,32914,2.0
+1652,2025-02-15,,Karachi,Electronics,53881,500.0
+1993,23/03/2025,Customer 238,Karachi,Clothing,3100,4.0
+1366,2025-11-17,Customer 23,Lahore,Books,Rs. 771,3.0
+1024,2025-04-12,Customer 233,Faisalabad,Home & Kitchen,3053,1.0
+1677,05/04/2025,Customer 25,FAISALABAD,Electronics,88407,5.0
+1999,2025-01-28,Customer 358,Lahore,Electronics,22864,2.0
+2190,2025-05-03,Customer 124,Islamabad,Home & Kitchen,15173,4.0
+1311,2025-12-03,Customer 59,Lahore,Home & Kitchen,"Rs. 17,784",1.0
+2061,26/03/2025,Customer 201,Multan,Clothing,"Rs. 5,204",4.0
+1641,04/12/2025,Customer 360,Lahore,Home & Kitchen,"Rs. 13,258",2.0
+1241,21/12/2025,Customer 16,Islamabad,Home & Kitchen,"Rs. 23,965",1.0
+1667,2025-11-09,Customer 187,lahore,Clothing,5453,2.0
+2326,2025-03-05,Customer 383,Islamabad,Electronics,"Rs. 19,740",1.0
+1099,2025-08-12,Customer 48,Islamabad,Home & Kitchen,3778,4.0
+1168,2025-03-07,Customer 224,Karachi,Books,2803,5.0
+1497,06/09/2025,Customer 293,Multan,Home & Kitchen,9567,4.0
+1276,2025-07-08,Customer 19,Karachi,Electronics,"Rs. 71,629",3.0
+2114,2025-12-18,Customer 168,Multan,Electronics,86333,2.0
+1715,2025-08-10,Customer 100, Faisalabad ,Books,2238,
+2293,03/03/2025,Customer 73, Lahore ,Books,1485,3.0
+1332,2025-06-24,Customer 132,Lahore,Electronics,40080,4.0
+1220,2025-07-09,Customer 185,Faisalabad,Home & Kitchen,5773,4.0
+1434,2025-11-11,Customer 386,Lahore,Home & Kitchen,17813,3.0
+2480,2025-02-21,Customer 133, Multan ,Clothing,1713,2.0
+2316,2025-04-16,Customer 120,Islamabad,Clothing,"Rs. 7,499",1.0
+1487,2025-12-29,Customer 115,multan,Books,1709,5.0
+1532,2025-01-30,Customer 387,multan,Electronics,27954,3.0
+2335,2025-11-22,Customer 146,Multan,Electronics,67146,4.0
+1261,24/04/2025,Customer 18,FAISALABAD,Books,"Rs. 2,156",3.0
+1811,2025-03-04,Customer 274,faisalabad,Books,"Rs. 2,391",4.0
+1306,2025-09-04,Customer 98,Faisalabad,clothing,"Rs. 5,688",2.0
+2298,2025-01-10,Customer 33,Lahore,Clothing,1222,1.0
+1197,21/10/2025,Customer 141,Karachi,Clothing,953,2.0
+2165,22/02/2025,Customer 204,Faisalabad,Books,1365,5.0
+2147,2025-03-19,Customer 251,Islamabad,Home & Kitchen,7149,4.0
+1495,2025-03-12,Customer 106,ISLAMABAD,Clothing,1365,3.0
+1111,2025-03-24,Customer 138,Multan,Clothing,"Rs. 5,330",3.0
+2109,12/05/2025,Customer 235,Faisalabad,Books,394,2.0
+1514,2025-01-30,Customer 256,karachi,Home & Kitchen,23731,2.0
+1692,2025-12-30,Customer 146,Lahore,Clothing,4267,5.0
+1370,2025-12-01,Customer 47,faisalabad,Clothing,6062,1.0
+1794,2025-10-04,Customer 38,FAISALABAD,Electronics,44668,5.0
+2099,2025-01-26,Customer 206,multan,Clothing,5396,1.0
+1927,2025-01-23,Customer 347,Faisalabad,Clothing,3479,
+1274,2025-12-24,Customer 241,FAISALABAD,Clothing,4433,4.0
+1397,28/07/2025,Customer 143,faisalabad,Books,1945,5.0
+2179,2025-10-06,Customer 148,Islamabad,Books,931,1.0
+2038,2025-03-31,Customer 132, Islamabad ,Electronics,52141,2.0
+2216,2025-06-13,Customer 185,multan,Electronics,"Rs. 40,818",1.0
+1798,2025-12-02,Customer 209,Faisalabad,Home & Kitchen,12642,4.0
+2212,2025-03-09,Customer 68,Multan,Clothing,1252,1.0
+2075,2025-01-17,Customer 28,Karachi,Home & Kitchen,2162,4.0
+2063,2025-05-25,Customer 123,lahore,clothing,3078,5.0
+1962,2025-04-17,,Faisalabad,Clothing,1273,4.0
+1419,2025-01-06,Customer 220,Islamabad,Home & Kitchen,9033,2.0
+2233,11/12/2025,Customer 198,Karachi,Home & Kitchen,23133,
+1376,2025-01-08,Customer 374,Multan,Home & Kitchen,"Rs. 14,734",2.0
+1464,2025-09-21,Customer 53,Multan,Books,978,1.0
+1471,2025-05-07,Customer 79,Karachi,Home & Kitchen,"Rs. 2,154",2.0
+2100,2025-02-21,Customer 290,Lahore,Books,2515,5.0
+1560,2025-10-29,Customer 169,KARACHI,Home & Kitchen,18219,1.0
+1303,2025-10-15,Customer 142,Lahore,Home & Kitchen,16920,4.0
+1583,2025-11-21,Customer 192,Faisalabad,Clothing,926,3.0
+1799,2025-11-02,Customer 104,Lahore,Electronics,57181,3.0
+1012,2025-11-15,Customer 95,Islamabad,Clothing,8855,4.0
+2299,2025-04-29,,Karachi,Books,472,4.0
+1539,2025-10-03,Customer 229,Multan,Books,1643,3.0
+1628,2025-09-21,Customer 74,Karachi,Books,842,2.0
+1282,2025-09-29,Customer 7,Karachi,Books,1098,2.0
+1984,2025-04-08,Customer 80,Karachi,Clothing,3073,1.0
+1923,2025-01-27,Customer 340,Karachi,Electronics,65134,5.0
+1224,2025-11-28,Customer 123,Faisalabad,Clothing,2631,1.0
+1673,05/11/2025,Customer 75,Karachi,Books,534,5.0
+2244,2025-04-08,Customer 221,Lahore,Home & Kitchen,16138,3.0
+1967,2025-07-27,Customer 305,Islamabad,Clothing,7710,5.0
+2150,2025-09-01,Customer 264,Faisalabad,Clothing,7400,5.0
+2094,2025-04-04,Customer 133,Lahore,Clothing,5904,1.0
+2244,2025-04-08,Customer 221,Lahore,Home & Kitchen,16138,3.0
+1995,2025-03-24,Customer 221,Multan,Clothing,6938,5.0
+1581,23/07/2025,Customer 291,Multan,Home & Kitchen,"Rs. 17,916",4.0
+2046,2025-04-05,Customer 344,Karachi,Home & Kitchen,"Rs. 13,007",5.0
+1078,2025-10-30,Customer 313,Faisalabad,Electronics,48506,2.0
+1548,2025-11-19,Customer 81,Karachi,Home & Kitchen,11468,2.0
+2142,2025-10-26,,Multan,Clothing,3584,1.0
+1749,30/03/2025,Customer 323, Lahore ,Clothing,7413,2.0
+1827,2025-03-21,Customer 270,Karachi,Clothing,4471,3.0
+1126,2025-09-04,Customer 160,Multan,Electronics,"Rs. 34,938",1.0
+2253,25/04/2025,Customer 177,Lahore,Books,2434,2.0
+1758,2025-07-01,Customer 319,Islamabad,Books,418,2.0
+2067,2025-12-21,Customer 353,MULTAN,Clothing,6683,1.0
+1577,19/03/2025,Customer 1,karachi,Books,1752,3.0
+1622,2025-07-17,Customer 331,lahore,Home & Kitchen,16119,3.0
+1768,2025-01-25,Customer 201,ISLAMABAD,Books,1957,2.0
+2230,2025-01-02,Customer 224,Multan,Books,2465,4.0
+2200,2025-06-03,Customer 346,Islamabad,Clothing,7849,4.0
+2031,2025-06-29,Customer 304,Karachi,Home & Kitchen,"Rs. 5,320",3.0
+2396,2025-07-31,Customer 96,multan,Clothing,"Rs. 5,200",3.0
+1803,2025-11-05,Customer 397,Multan,Clothing,5519,2.0
+1845,17/02/2025,Customer 104,Faisalabad,Books,1559,4.0
+2305,27/11/2025,Customer 295,Multan,Home & Kitchen,3616,3.0
+1693,16/04/2025,Customer 47,Lahore,Books,1922,1.0
+2327,2025-09-15,Customer 267,FAISALABAD,Home & Kitchen,16436,3.0
+1260,2025-05-07,Customer 14,Faisalabad,Home & Kitchen,22443,5.0
+1283,2025-07-30,Customer 33,Lahore,Home & Kitchen,24046,5.0
+1635,2025-05-13,Customer 69,Multan,Books,300,4.0
+2455,2025-03-08,Customer 215,Multan,Clothing,5526,1.0
+1475,2025-08-30,Customer 218,Islamabad,Clothing,5046,4.0
+1456,2025-08-19,Customer 85,FAISALABAD,Books,"Rs. 1,372",2.0
+1321,21/06/2025,Customer 349,Multan,Clothing,"Rs. 1,947",3.0
+1435,2025-06-08,Customer 134,Islamabad,Books,2354,4.0
+2488,2025-02-12,Customer 370,Multan,Home & Kitchen,13005,4.0
+1300,2025-12-14,Customer 248,ISLAMABAD,Clothing,7692,2.0
+1437,22/04/2025,Customer 145,Multan,Electronics,65940,4.0
+2408,2025-10-21,Customer 333,Islamabad,Home & Kitchen,14023,4.0
+1439,2025-10-30,Customer 20,Karachi,Clothing,7574,4.0
+1326,2025-11-03,Customer 97,FAISALABAD,Books,"Rs. 2,650",3.0
+1404,2025-08-29,Customer 261,FAISALABAD,Books,2548,1.0
+2290,2025-05-19,Customer 245,Faisalabad,Home & Kitchen,13385,4.0
+1565,22/09/2025,Customer 334,Faisalabad,Clothing,4764,5.0
+1293,05/02/2025,Customer 73,Faisalabad,Electronics,37242,3.0
+1279,2025-11-25,Customer 57,Multan,Books,722,4.0
+1656,2025-12-27,Customer 39,Islamabad,Home & Kitchen,"Rs. 15,824",4.0
+2345,24/05/2025,Customer 232,Islamabad,Electronics,71339,5.0
+1733,30/12/2025,Customer 56,Multan,Electronics,65696,5.0
+1554,2025-02-05,Customer 3,Faisalabad,Clothing,7003,4.0
+1095,2025-03-31,Customer 312,Lahore,Clothing,4389,
+2459,2025-07-14,Customer 370,multan,Home & Kitchen,7801,1.0
+2256,2025-02-12,Customer 154,Karachi,clothing,"Rs. 3,045",1.0
+1246,2025-10-17,Customer 140,Islamabad,Books,"Rs. 1,315",1.0
+1946,2025-11-11,Customer 223,lahore,Electronics,"Rs. 62,479",1.0
+2192,2025-07-07,Customer 120,Lahore,Home & Kitchen,17406,3.0
+1776,2025-10-05,Customer 252,Multan,Electronics,"Rs. 89,816",1.0
+1427,2025-04-20,Customer 30,Lahore,Electronics,44001,1.0
+2187,2025-11-23,Customer 253,Multan,Books,1394,3.0
+1150,2025-02-18,Customer 192,Islamabad,Electronics,83414,2.0
+1227,2025-05-31,Customer 12,Multan,Clothing,5787,3.0
+1866,2025-07-25,Customer 168,Lahore,Electronics,"Rs. 55,846",5.0
+1968,2025-12-31,Customer 241,Multan,Clothing,8477,4.0
+2119,2025-05-27,Customer 225,FAISALABAD,Clothing,1740,2.0
+2246,2025-12-09,Customer 113,Lahore,Clothing,"Rs. 4,855",1.0
+1901,26/02/2025,Customer 345,faisalabad,Home & Kitchen,"Rs. 17,747",
+1700,2025-05-24,Customer 240,Multan,Home & Kitchen,2653,3.0
+1602,2025-08-23,,Lahore,Clothing,5057,5.0
+2292,2025-09-22,Customer 107,Faisalabad,Home & Kitchen,22569,3.0
+2059,2025-11-10,Customer 103,Faisalabad,Books,2153,4.0
+1218,2025-05-10,Customer 293,Lahore,Clothing,1005,5.0
+2097,27/01/2025,Customer 46,Karachi,Home & Kitchen,8945,3.0
+1818,2025-04-13,Customer 383,Islamabad,Home & Kitchen,13644,1.0
+1221,13/07/2025,Customer 164,Faisalabad,Electronics,"Rs. 80,641",4.0
+1214,2025-08-04,Customer 282,Lahore,Clothing,2250,5.0
+2434,2025-05-16,Customer 177,Karachi,Books,2230,4.0
+1908,2025-09-05,Customer 281,Islamabad,Clothing,5331,2.0
+1395,2025-06-16,Customer 92,Islamabad,Electronics,39985,1.0
+1368,2025-07-11,Customer 77,Karachi,Clothing,4440,1.0
+1925,18/11/2025,Customer 318,Islamabad,Books,509,4.0
+1013,30/11/2025,Customer 176,Karachi,Clothing,4383,2.0
+2424,2025-02-19,,Lahore,Clothing,3863,5.0
+2223,2025-09-21,Customer 339,MULTAN,Books,2582,5.0
+1235,2025-08-24,Customer 372,karachi,Home & Kitchen,16332,3.0
+1696,2025-12-01,Customer 316,Karachi,Books,Rs. 818,5.0
+2085,05/08/2025,Customer 334,Faisalabad,Home & Kitchen,9975,2.0
+2450,2025-04-02,Customer 194,lahore,Electronics,17969,1.0
+2370,2025-01-27,Customer 322,Multan,Clothing,2144,1.0
+2322,2025-03-22,Customer 230,Lahore,Electronics,66247,1.0
+1064,2025-04-01,Customer 281,faisalabad,Clothing,876,3.0
+1735,2025-12-11,Customer 88,Lahore,Electronics,86784,2.0
+2024,2025-10-09,Customer 96,Lahore,Home & Kitchen,6395,3.0
+1965,01/04/2025,Customer 309,Lahore,Clothing,1258,1.0
+1608,2025-10-04,Customer 166,Multan,Clothing,7809,4.0
+1014,2025-01-02,Customer 368,FAISALABAD,Electronics,16646,3.0
+1840,2025-03-18,Customer 37,Faisalabad,Clothing,2044,5.0
+1436,2025-10-18,Customer 351,Karachi,Home & Kitchen,"Rs. 2,358",4.0
+1018,2025-10-18,Customer 271, Lahore ,Clothing,1705,1.0
+1765,04/05/2025,Customer 336,Islamabad,Clothing,2816,5.0
+1349,26/09/2025,Customer 354,Multan,Books,1192,5.0
+1208,2025-07-11,Customer 356,multan,Books,1022,5.0
+2115,2025-03-21,Customer 184,Faisalabad,Home & Kitchen,9248,5.0
+2332,2025-03-20,Customer 211,Islamabad,Clothing,1514,1.0
+1342,2025-06-20,Customer 338,Faisalabad,Home & Kitchen,10128,3.0
+1345,31/05/2025,Customer 6,Islamabad,Clothing,3476,3.0
+2385,01/10/2025,Customer 156,Lahore,Clothing,2569,1.0
+2417,08/03/2025,Customer 257,Multan,Clothing,1754,2.0
+1552,2025-09-17,,Multan,Home & Kitchen,16337,3.0
+1599,2025-08-09,Customer 292,LAHORE,Electronics,32388,3.0
+1033,05/07/2025,Customer 303,Faisalabad,Electronics,47391,3.0
+1373,04/03/2025,Customer 273,Multan,Books,2961,1.0
+1658,2025-02-12,Customer 296,multan,Electronics,31558,1.0
+1173,01/08/2025,Customer 103,Multan,Clothing,4593,4.0
+2087,2025-10-20,Customer 389,Islamabad,Books,1268,1.0
+2427,2025-11-04,Customer 382,Faisalabad,Electronics,16563,4.0
+1409,05/10/2025,Customer 147, Karachi ,Home & Kitchen,14621,5.0
+2051,2025-11-20,Customer 153,Faisalabad,Clothing,"Rs. 8,796",
+2471,2025-02-27,Customer 53,Faisalabad,Books,Rs. 827,3.0
+1201,01/06/2025,Customer 84,Faisalabad,Clothing,"Rs. 8,197",3.0
+2317,08/08/2025,Customer 6,Lahore,Home & Kitchen,4553,5.0
+1861,07/12/2025,Customer 286,Karachi,Clothing,"Rs. 7,042",5.0
+2441,23/02/2025,Customer 331,lahore,Clothing,"Rs. 2,214",3.0
+2166,2025-02-11,Customer 373,Faisalabad,Home & Kitchen,"Rs. 16,141",4.0
+2419,2025-07-15,Customer 273,Karachi,Electronics,84683,2.0
+2454,2025-11-06,Customer 17,Karachi,Electronics,15313,1.0
+2362,2025-01-03,Customer 259,Multan,Electronics,13355,1.0
+1490,2025-02-06,Customer 65,Faisalabad,Home & Kitchen,13429,5.0
+2452,2025-03-05,Customer 273,Islamabad,Clothing,5141,5.0
+1213,22/01/2025,Customer 121,Multan,Electronics,77172,1.0
+1134,2025-05-27,Customer 45,Karachi,Clothing,6133,4.0
+1061,08/04/2025,Customer 240,Karachi,Books,"Rs. 2,864",4.0
+1691,2025-12-10,Customer 234,Karachi,Clothing,Rs. 899,4.0
+1027,2025-12-28,Customer 149,KARACHI,Clothing,6820,3.0
+1101,08/09/2025,Customer 192,Faisalabad,Books,"Rs. 1,096",3.0
+1975,2025-03-31,Customer 375,Multan,Electronics,71938,2.0
+1777,16/10/2025,Customer 371,Karachi,Clothing,4671,4.0
+1789,04/05/2025,Customer 55,Karachi,Clothing,4987,1.0
+1521,02/03/2025,Customer 177,ISLAMABAD,Home & Kitchen,"Rs. 4,988",5.0
+1364,2025-10-20,Customer 251,Karachi,Clothing,7199,2.0
+1310,2025-08-18,Customer 350,Karachi,Home & Kitchen,12586,2.0
+1796,2025-03-02,Customer 1,Faisalabad,Clothing,"Rs. 5,296",2.0
+1829,24/03/2025,Customer 120,islamabad,Books,2806,3.0
+2277,15/05/2025,Customer 250,Islamabad,Electronics,87616,4.0
+1545,08/01/2025,Customer 216, Faisalabad ,Electronics,24549,2.0
+1940,2025-09-18,Customer 244,Lahore,Home & Kitchen,21927,1.0
+1442,2025-11-19,Customer 329,multan,Clothing,3007,5.0
+1648,2025-10-29,Customer 67,Multan,Home & Kitchen,18759,5.0
+2004,2025-10-30,Customer 363, Islamabad ,Home & Kitchen,3234,5.0
+1477,01/03/2025,Customer 280, Islamabad ,Books,929,
+2047,2025-04-17,Customer 379,Islamabad,Electronics,85538,4.0
+1063,2025-05-19,Customer 345,Karachi,Books,953,
+2173,06/09/2025,Customer 344,Islamabad,Clothing,6607,3.0
+1484,2025-04-03,Customer 263,Multan,Books,1622,5.0
+2027,2025-03-07,,multan,Books,1165,5.0
+2282,2025-04-17,Customer 46,Lahore,Electronics,32029,4.0
+1053,21/12/2025,Customer 64,MULTAN,Home & Kitchen,17776,3.0
+1243,2025-11-13,Customer 211,Multan,Home & Kitchen,6075,5.0
+2198,2025-09-11,Customer 164,karachi,Home & Kitchen,24518,5.0
+1036,2025-10-17,Customer 389,Faisalabad,Electronics,"Rs. 78,211",4.0
+2203,2025-12-14,Customer 123,Islamabad,Home & Kitchen,4502,3.0
+1739,2025-05-20,Customer 350,karachi,Books,2253,3.0
+1121,10/06/2025,Customer 118,Islamabad,Clothing,"Rs. 4,657",1.0
+2483,2025-08-03,Customer 45,FAISALABAD,Clothing,996,4.0
+2300,2025-12-18,Customer 313,Multan,Electronics,43258,5.0
+2020,2025-04-26,Customer 41,Karachi,Home & Kitchen,14843,3.0
+1045,09/11/2025,Customer 35,Karachi,Electronics,8383,3.0
+2325,09/03/2025,Customer 184,Lahore,Electronics,64930,2.0
+1837,15/06/2025,Customer 355,Lahore,Home & Kitchen,11757,5.0
+1077,14/08/2025,Customer 53,Karachi,Electronics,13394,2.0
+1369,25/10/2025,,Lahore,Books,583,2.0
+1907,2025-05-14,Customer 124,Lahore,Clothing,4030,4.0
+2237,22/01/2025,Customer 339,Karachi,Electronics,9845,5.0
+1268,2025-04-10,Customer 68,Multan,Clothing,3704,5.0
+2336,2025-12-03,Customer 137,Karachi,Books,"Rs. 2,527",5.0
+1729,15/09/2025,Customer 6,ISLAMABAD,Books,606,5.0
+1445,02/08/2025,Customer 235,Islamabad,Clothing,2379,1.0
+1504,2025-07-16,Customer 251,Karachi,Electronics,62443,5.0
+2058,2025-04-16,Customer 65,Lahore,Electronics,79600,5.0
+2034,2025-01-23,Customer 365,Islamabad,Clothing,4600,4.0
+2185,14/03/2025,Customer 167,Lahore,Home & Kitchen,10489,
+1286,2025-06-05,Customer 257,Lahore,Books,"Rs. 1,352",4.0
+1296,2025-06-06,Customer 353,Multan,Clothing,"Rs. 7,085",2.0
+1626,2025-07-20,Customer 158,Islamabad,Books,"Rs. 2,505",3.0
+1278,2025-07-10,Customer 15,Islamabad,Clothing,8454,4.0
+2472,2025-06-27,Customer 338,Karachi,Clothing,2883,5.0
+1485,18/11/2025,Customer 217,Lahore,Electronics,64021,5.0
+1183,2025-12-20,Customer 137,ISLAMABAD,Books,2285,1.0
+1971,2025-04-28,Customer 258,Islamabad,Clothing,"Rs. 7,725",5.0
+2350,2025-06-23,Customer 117,Lahore,Electronics,56303,1.0
+1685,13/06/2025,Customer 80,multan,Clothing,1612,5.0
+1170,2025-11-19,Customer 170,FAISALABAD,Books,2531,4.0
+1037,13/09/2025,Customer 150,faisalabad,Books,2798,2.0
+2181,16/10/2025,Customer 242,Karachi,Home & Kitchen,"Rs. 4,238",4.0
+1003,2025-09-07,Customer 125,Karachi,Clothing,3499,3.0
+1755,2025-09-26,Customer 239,ISLAMABAD,Clothing,5391,3.0
+1509,18/03/2025,Customer 142,Karachi,Home & Kitchen,20099,5.0
+1498,2025-10-31,Customer 302,Karachi,home & kitchen,16402,3.0
+1309,19/02/2025,Customer 185,Multan,Clothing,7617,3.0
+2314,2025-06-13,Customer 231,ISLAMABAD,Electronics,15853,2.0
+2439,2025-03-05,Customer 325,Faisalabad,Home & Kitchen,7634,2.0
+2446,2025-12-04,Customer 125, Multan ,Electronics,"Rs. 8,675",1.0
+1142,2025-09-03,Customer 55,Lahore,Books,512,4.0
+2248,2025-04-09,Customer 56,Islamabad,Books,1026,2.0
+1865,14/12/2025,Customer 141,faisalabad,Clothing,5351,5.0
+1184,2025-11-16,Customer 331,Faisalabad,Clothing,911,2.0
+2496,2025-01-05,Customer 111,ISLAMABAD,Clothing,"Rs. 5,954",4.0
+2011,2025-09-05,Customer 12,Islamabad,Clothing,"Rs. 5,144",3.0
+1913,06/02/2025,Customer 151,Multan,Home & Kitchen,7282,4.0
+1849,19/10/2025,Customer 226,Karachi,Electronics,47115,3.0
+1512,2025-06-16,Customer 5,Multan,Clothing,7722,1.0
+1732,2025-07-15,Customer 73, Lahore ,Clothing,8142,5.0
+1997,17/07/2025,Customer 235,Faisalabad,Electronics,38842,5.0
+1888,2025-11-17,Customer 338,Islamabad,Home & Kitchen,8583,2.0
+1118,2025-12-24,Customer 379,karachi,Clothing,1652,3.0
+2026,2025-01-21,Customer 86,Multan,Books,"Rs. 2,067",3.0
+1114,2025-10-25,Customer 109,Karachi,Clothing,1175,4.0
+1546,2025-06-08,Customer 332,Faisalabad,Books,"Rs. 2,471",3.0
+1166,2025-07-21,Customer 361,Karachi,Electronics,"Rs. 85,966",3.0
+1185,27/07/2025,Customer 321,Multan,Electronics,60713,4.0
+2397,11/07/2025,Customer 116,Multan,Home & Kitchen,12059,5.0
+1275,2025-02-27,,Multan,Books,825,2.0
+2002,2025-06-03,Customer 165,MULTAN,Books,2816,3.0
+1705,05/06/2025,Customer 94,Islamabad,Clothing,4828,3.0
+2025,06/07/2025,Customer 197,Faisalabad,Clothing,5776,2.0
+1384,2025-07-26,Customer 389,Multan,Home & Kitchen,4341,3.0
+2430,2025-05-28,Customer 36,Lahore,Books,1715,2.0
+1562,2025-09-04,Customer 192, Multan ,Home & Kitchen,23663,
+1863,2025-12-17,Customer 381,Lahore,Clothing,4587,5.0
+2045,21/11/2025,Customer 147,islamabad,Clothing,8257,4.0
+1177,25/12/2025,Customer 31,Karachi,Home & Kitchen,21091,4.0
+2360,2025-11-13,Customer 325,lahore,Clothing,2757,3.0
+1380,2025-04-01,Customer 56,Lahore,Electronics,81186,5.0
+2196,2025-09-22,Customer 242,Islamabad,Electronics,"Rs. 85,626",4.0
+2017,21/04/2025,Customer 253,Multan,Home & Kitchen,12529,2.0
+1520,2025-04-20,Customer 131,Islamabad,Clothing,8683,4.0
+1831,2025-01-01,Customer 353,Karachi,Books,"Rs. 2,884",2.0
+1508,2025-04-01,Customer 191,ISLAMABAD,Clothing,2901,1.0
+2177,18/05/2025,Customer 145,Islamabad,Clothing,7633,4.0
+1414,2025-10-20,Customer 365,Lahore,Clothing,8341,2.0
+1623,2025-02-07,Customer 148,Multan,Electronics,19102,5.0
+1873,30/11/2025,Customer 216,Karachi,Home & Kitchen,8479,5.0
+1859,2025-07-16,Customer 24,MULTAN,Clothing,4918,4.0
+1642,2025-12-29,Customer 194,Multan,Electronics,22472,4.0
+2341,21/07/2025,Customer 158,Karachi,Home & Kitchen,"Rs. 4,594",3.0
+1259,2025-05-25,Customer 7,Multan,Electronics,69215,1.0
+1835,2025-09-20,Customer 101,Multan,Clothing,7406,4.0
+1663,2025-12-13,,Faisalabad,Home & Kitchen,20651,2.0
+2499,2025-07-19,Customer 261,Lahore,Clothing,4661,5.0
+1338,2025-04-22,Customer 398,Lahore,Clothing,7939,2.0
+1399,2025-11-10,Customer 254,Lahore,Electronics,25320,2.0
+2448,2025-02-06,Customer 134,Lahore,Clothing,4710,3.0
+1606,2025-10-05,Customer 53,Lahore,Books,"Rs. 2,668",5.0
+1481,23/11/2025,Customer 356,Islamabad,Clothing,"Rs. 7,296",3.0
+2447,2025-08-10,Customer 118,Lahore,Home & Kitchen,20350,4.0
+2144,2025-02-28,Customer 235,karachi,Books,2682,5.0
+1918,2025-09-29,Customer 275,Islamabad,Electronics,23789,3.0
+2018,2025-03-15,Customer 387,lahore,Clothing,7891,3.0
+1876,2025-08-19,Customer 249,Islamabad,Electronics,"Rs. 56,019",1.0
+1660,2025-03-06,Customer 134,Islamabad,Home & Kitchen,13554,1.0
+2022,2025-09-15,Customer 263,Karachi,Home & Kitchen,7036,
+1790,2025-04-21,Customer 207,Karachi,Electronics,34363,4.0
+1257,08/02/2025,Customer 22,Multan,Clothing,4047,4.0
+1969,06/07/2025,Customer 324,Islamabad,Electronics,52571,2.0
+1953,04/10/2025,Customer 58, Multan ,Electronics,18271,5.0
+2274,2025-04-25,Customer 278,Karachi,Electronics,78790,5.0
